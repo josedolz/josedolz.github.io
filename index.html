@@ -1,1142 +1,1232 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
-  "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<link rel="shortcut icon" href="myIcon.ico">
-<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
-
-<meta name="description" content="Jose Dolz&#39;s home page">
-<link rel="stylesheet" href="jemdoc.css" type="text/css">
-<title>Jose Dolz&#39;s Homepage</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jose Dolz — Associate Professor, ÉTS Montréal</title>
+<meta name="description" content="Jose Dolz is an Associate Professor at ÉTS Montréal (LIVIA) working on deep learning for medical imaging and computer vision: vision-language models, uncertainty and calibration, conformal prediction, and learning with limited supervision.">
+<meta name="author" content="Jose Dolz">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://josedolz.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Jose Dolz — ÉTS Montréal">
+<meta property="og:description" content="Deep learning for medical imaging and computer vision: vision-language models, calibration, conformal prediction, learning with limited supervision.">
+<meta property="og:url" content="https://josedolz.github.io/">
+<meta property="og:image" content="https://josedolz.github.io/pic/jose-photo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f4fa0'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EJD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jose Dolz",
+  "jobTitle": "Associate Professor",
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "ÉTS Montréal", "url": "https://www.etsmtl.ca/"},
+  "url": "https://josedolz.github.io/",
+  "image": "https://josedolz.github.io/pic/jose-photo.png",
+  "email": "mailto:jose.dolz@etsmtl.ca",
+  "sameAs": [
+    "https://scholar.google.com/citations?user=yHQIFFMAAAAJ",
+    "https://github.com/josedolz",
+    "https://twitter.com/josedolz_ets",
+    "https://orcid.org/0000-0002-2436-7750"
+  ]
+}
+</script>
 </head>
 <body>
-<div id="layout-content" style="margin-top:25px">
-	
-<table>
-	<tbody>
-		<tr>
-			<td width="670">
-				<div id="toptitle">					
-					<h1>Jose Dolz</h1>
-				</div>
-				<p>
-					<b style="font-size:18px;">Associate Professor</b><br>
-				   	<a href="https://www.etsmtl.ca/">ETS Montreal</a><br>
-					   <a href="https://liviamtl.ca/">Laboratory for Image, vision and AI (LIVIA)</a><br>
-					  
-					Montreal, CA<br>
-					<br>
-					<b>Email:</b> <a href="mailto:jose.dolz@etsmtl.ca">jose dot dolz at etsmtl dot ca</a><br><br>
-				</p>
-				<p> <a href="https://scholar.google.com/citations?user=yHQIFFMAAAAJ&hl=en"><img src="./pic/google_scholar.png" height="30px" style="margin-bottom:-3px"></a>
-					<a href="https://github.com/josedolz"><img src="./pic/github_s.jpg" height="30px" style="margin-bottom:-3px"></a>
-					<a href="https://twitter.com/josedolz_ets"><img src="./pic/twitter.png" height="30px" style="margin-bottom:-3px"></a>
-				<!--<a href=""><img src="./pic/LinkedIn_s.png" height="30px" style="margin-bottom:-3px"></a>-->
-				</p>
-			</td>
-			<td>
-				<img src="./pic/jose-photo.png" border="0" width="300"><br>
-			</td>
-		</tr><tr>
-	</tr></tbody>
-</table>
+<a class="skip" href="#main">Skip to content</a>
 
-<h2>Short-Bio </h2>
-<p>
-	I am an Associate Professor in the Department of Software and IT Engineering at the <a href="https://https://www.etsmtl.ca/">ETS Montreal</a>.
-	Prior to be appointed Professor, I was a post-doctoral fellow at the same institution. I obtained my B.Sc and M.Sc in the Polytechnic University
-	of Valencia, Spain, and his Ph.D. at the University of Lille 2, France, in 2016. I was recipient of a Marie-Curie FP7 Fellowship 
-	(2013-2016) to pursue my doctoral studies. My current research focuses on deep learning, medical imaging, optimization and learning strategies with limited supervision. 
-	Up to date, I have (co-)authored over 80 fully peer-reviewed papers, many of which published in the top venues in medical imaging (MICCAI/IPMI/MedIA/TMI/NeuroImage),
-	computer vision (CVPR, ICCV, ECCV) and machine learning (ICML, ICLR, NeurIPS). Furthermore, I have given 5 tutorials on learning with limited supervision at MICCAI (2019-2022) and ICPR(2022), and one in foundation models (MICCAI 2024)
-	participated in the organization of three summer schools in Deep Learning for Medical Imaging and recognized several times as <em>Outstanding Reviewer</em> (MICCAI'20, ECCV'20, CVPR'21, CVPR'22, NeurIPS'22, ICCV'23, CVPR'25).
-</p>
+<!-- ================= FLOATING NAV ================= -->
+<header class="navwrap">
+  <nav class="pillnav" aria-label="Sections">
+    <a class="logo" href="#top" aria-label="Back to top">JD</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#news">News</a>
+      <a href="#students">Students</a>
+    </div>
+  </nav>
+</header>
 
+<!-- ================= HERO ================= -->
+<section id="top" class="hero">
+  <div class="blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+  <div class="hero-inner">
+    <img class="hero-photo" src="pic/jose-photo.png" alt="Portrait of Jose Dolz" width="150" height="150">
+    <div>
+      <h1>Jose Dolz</h1>
+      <p class="hero-sub">Associate Professor, ÉTS Montréal</p>
+      <p class="hero-lead">I work on deep learning for medical imaging and computer vision: adapting foundation models with few labels, and making their predictions reliable enough to trust.</p>
+      <div class="hero-btns">
+        <a class="btn primary" href="#publications">Publications <span aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="https://liviamtl.ca/" target="_blank" rel="noopener">The lab <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
 
-<h2>News</h2>
-<div style="height: 280px; overflow: auto;">
-<ul>
-    <li><p1>[09/2026] One paper accepted at NeurIPS 2026</a>
-    <li><p1>[05/2026] One paper accepted at ECCV 2026</a>
-    <li><p1>[05/2026] Two papers accepted at MICCAI 2026</a>
-    <li><p1>[01/2026] Two papers accepted at CVPR 2026</a>
-    <li><p1>[01/2026] One paper accepted at ICLR 2026</a>
-    <li><p1>[06/2025] One paper accepted at ICCV 2025</a>
-	<li><p1>[05/2025] Four papers accepted at MICCAI 2025</a>
-    <li><p1>[03/2025] Two papers accepted at CVPR 2025</a>
-	<li><p1>[03/2025] I am acting as Area Chair at NeurIPS 2025.</a>
-	<li><p1>[02/2025] Three papers accepted at IPMI 2025</a>
-	<li><p1>[01/2025] I am acting as Area Chair at MICCAI 2025.</a>
-	<li><p1>[09/2024] Two papers accepted at WACV 2025</a>
-	<li><p1>[03/2024] Two papers early accepted at MICCAI 2024</a>
-	<li><p1>[03/2024] I am acting as Area Chair at NeurIPS 2024.</a>
-	<li><p1>[03/2024] I am acting as Area Chair at ECCV 2024.</a>
-	<li>
-		[03/2024] Two papers accepted at <a href="https://cvpr.thecvf.com/Conferences/2024/AcceptedPapers" target="_blank">CVPR'24</a>.
-	</li> 
-	<li>
-		[11/2023] Two recent papers accepted at MedIA: <strong>Do We Really Need Dice? The Hidden Region-Size Biases of Segmentation Losses </strong> <a href="https://www.sciencedirect.com/science/article/pii/S136184152300275X">Paper</a>  <strong>Anatomically-aware Uncertainty for Semi-supervised Image Segmentation Medical Image Analysis </strong> <a href="https://www.sciencedirect.com/science/article/pii/S1361841523002712">Paper</a> 
-	</li> 
-	<li>
-		[07/2023] One paper accepted at <a href="https://iccv2023.thecvf.com" target="_blank">ICCV'23</a>.
-	</li> 
-	<li>
-		[06/2023] Two papers accepted at <a href="https://conferences.miccai.org/2023/en/" target="_blank">MICCAI'23</a>.
-	</li> 
-	<li>
-		[03/2023] Two papers accepted at <a href="https://cvpr2023.thecvf.com" target="_blank">CVPR'23</a>.
-	</li> 
-		<li>
-		[02/2023] Two papers accepted at <a href="https://www.ipmi2023.org/en/" target="_blank">IPMI'23</a> (both as oral).
-	</li> 
-	<li>
-		[01/2023] I am acting as Area Chair at MICCAI 2023.
-	</li> 
-	<li>
-		[01/2023] One paper accepted at MedIA: <strong>Mixed-supervised segmentation: Confidence maximization helps knowledge distillation </strong> <a href="https://arxiv.org/pdf/2109.10902">Paper</a> <a href="https://github.com/by-liu/MSL-student-becomes-master">Code</a> 
-	</li> 
-	<li>
-		[10/2022] One paper accepted at MedIA: <strong>Constrained unsupervised anomaly segmentation </strong> <a href="https://arxiv.org/pdf/2203.01671.pdf">Paper</a> <a href="https://github.com/jusiro/constrained_anomaly_segmentation/">Code</a> 
-	</li> 
-	<li><p1>[06/2021] One paper accepted at MICCAI'22: <strong>Leveraging Labeling Representations in Uncertainty-based Semi-supervised Segmentation </strong> <a href="https://arxiv.org/pdf/2203.05682.pdf">Paper</a> </a> 
-	
-	<li><p1>[03/2022] One paper accepted at CVPR'22: <strong>The Devil is in the Margin: Margin-based Label Smoothing for Network Calibration </strong> <a href="https://arxiv.org/pdf/2111.15430.pdf">Paper</a> <a href="https://github.com/by-liu/MbLS">Code</a> 
-	
-	<li><p1>[01/2022] One paper accepted at MedIA: <strong>Weakly supervised segmentation with cross-modality equivariant constraints </strong> <a href="https://arxiv.org/pdf/2104.02488.pdf">Paper</a> <a href="https://github.com/gaurav104/WSS-CMER">Code</a> 
-	
-	<li><p1>[01/2022] I am acting as Area Chair at MICCAI 2022.</a>
-	
-	<li><p1>[01/2022] I will be part of the technical committee of MIDL for the next 3 years (2022-2024).</p1></li>
-	
-	<li><p1>[06/2021] One paper accepted at MICCAI'21: <strong>Orthogonal Ensemble Networks for Biomedical Image Segmentation </strong> <a href="https://arxiv.org/pdf/2105.10827.pdf">Paper</a> <a href="https://github.com/agosl/Orthogonal_Ensemble_Networks">Code</a> 
-	
-	<li><p1>[02/2021] I am acting as Area Chair at MICCAI 2021.</a>
-
-</ul>
+<!-- ================= PUBLISHED IN ================= -->
+<div class="venues" aria-label="Published in">
+  <span class="venues-label">Published in</span>
+  <div class="marquee">
+    <div class="track">
+      <span>NeurIPS</span><span>CVPR</span><span>ICCV</span><span>ECCV</span><span>ICLR</span><span>ICML</span><span>MICCAI</span><span>IPMI</span><span>Medical Image Analysis</span><span>IEEE TMI</span><span>IJCV</span><span>NeuroImage</span>
+      <span aria-hidden="true">NeurIPS</span><span aria-hidden="true">CVPR</span><span aria-hidden="true">ICCV</span><span aria-hidden="true">ECCV</span><span aria-hidden="true">ICLR</span><span aria-hidden="true">ICML</span><span aria-hidden="true">MICCAI</span><span aria-hidden="true">IPMI</span><span aria-hidden="true">Medical Image Analysis</span><span aria-hidden="true">IEEE TMI</span><span aria-hidden="true">IJCV</span><span aria-hidden="true">NeuroImage</span>
+    </div>
+  </div>
 </div>
 
+<div class="layout" id="main">
 
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="side">
+    <div class="side-card">
+      <div class="side-head">
+        <img src="pic/jose-photo.png" alt="" width="72" height="72">
+        <p class="side-name">Jose Dolz</p>
+      </div>
+      <p class="side-role">Associate Professor, ÉTS Montréal</p>
+      <ul class="icons" aria-label="Profiles">
+        <li><a href="mailto:jose.dolz@etsmtl.ca" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.3 7 12 11.4 18.7 7H5.3z"/></svg></a></li>
+        <li><a href="https://scholar.google.com/citations?user=yHQIFFMAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a></li>
+        <li><a href="https://twitter.com/josedolz_ets" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></li>
+        <li><a href="https://github.com/josedolz" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></li>
+        <li><a href="https://orcid.org/0000-0002-2436-7750" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zM7.4 5.6a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9zM6.7 9h1.4v9.4H6.7V9zm3.7 0h3.8c3.6 0 5.2 2.6 5.2 4.7 0 2.3-1.8 4.7-5.2 4.7h-3.8V9zm1.4 1.3v6.8h2.3c3.2 0 3.9-2.4 3.9-3.4 0-1.6-1-3.4-3.8-3.4h-2.4z"/></svg></a></li>
+      </ul>
 
+      <p class="side-label">Career</p>
+      <ol class="career">
+        <li class="now"><span class="when">Now</span><div><strong>Associate Professor</strong> <span class="pill now-pill">NOW</span><br><span class="muted">Software &amp; IT Engineering, ÉTS Montréal · LIVIA</span></div></li>
+        <li><span class="when">Postdoc</span><div><strong>Postdoctoral fellow</strong><br><span class="muted">ÉTS Montréal</span></div></li>
+        <li><span class="when">2016</span><div><strong>Ph.D.</strong><br><span class="muted">University of Lille 2 · Marie-Curie FP7 Fellow</span></div></li>
+        <li><span class="when">B.Sc./M.Sc.</span><div><span class="muted">Polytechnic University of Valencia</span></div></li>
+      </ol>
+    </div>
+  </aside>
 
+  <!-- ================= MAIN ================= -->
+  <main class="content">
 
-<h2>Selected Publications [<a href="https://scholar.google.com.sg/citations?user=yHQIFFMAAAAJ&hl=en" target="_blank">Google Scholar</a>]</h2>
-<!-- (* Co-first auhtor; † indicates corresponding authorship) -->
-<table id="tbPublications" width="100%">
-	<tbody>
+    <section id="about" class="block">
+      <h2 class="headline">Learning more from less — and knowing when to trust it.</h2>
+      <p>
+        I am an Associate Professor in the Department of Software and IT Engineering at
+        <a href="https://www.etsmtl.ca/" target="_blank" rel="noopener">ÉTS Montréal</a>.
+        Before being appointed Professor, I was a postdoctoral fellow at the same institution.
+        I obtained my B.Sc. and M.Sc. from the Polytechnic University of Valencia, Spain, and my Ph.D. from the
+        University of Lille 2, France, in 2016, supported by a Marie-Curie FP7 Fellowship (2013–2016).
+      </p>
+      <p>
+        My research focuses on deep learning, medical imaging, optimization and learning strategies with limited supervision.
+        To date, I have (co-)authored over 80 peer-reviewed papers, many of them in the top venues in medical imaging
+        (MICCAI, IPMI, MedIA, TMI, NeuroImage), computer vision (CVPR, ICCV, ECCV) and machine learning (ICML, ICLR, NeurIPS).
+        I have given five tutorials on learning with limited supervision at MICCAI (2019–2022) and ICPR (2022), and one on
+        foundation models (MICCAI 2024), co-organized three summer schools on deep learning for medical imaging, and been
+        recognized several times as <em>Outstanding Reviewer</em>.
+      </p>
+      <a class="lab-card" href="https://liviamtl.ca/" target="_blank" rel="noopener">
+        <span class="lab-logo" aria-hidden="true">LIVIA</span>
+        <span>
+          <span class="eyebrow">The lab</span>
+          <strong>LIVIA — Laboratory for Imaging, Vision and AI</strong>
+          <span class="muted">Based at ÉTS Montréal, LIVIA works on computer vision, medical image analysis and machine learning.</span>
+          <span class="go">Visit the lab <span aria-hidden="true">↗</span></span>
+        </span>
+      </a>
+    </section>
 
-    <!-- 2026 -->
-    <tr><td colspan="2"><h3>2026</h3></td></tr>
-    <tr>
-        <td><img src="./images/CaCT.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Class Adaptive Conformal Training</strong></p1><br />
-            Badr-Eddine Marani, Julio Silva-Rodriguez, Ismail Ben Ayed, Maria Vakalopoulou, Stergios Christodoulidis, <strong>Jose Dolz</strong> <br />
-            <em>NeurIPS 2026.</em>
-            <p><a href="https://neurips.cc/virtual/2026/loc/atlanta/poster/152303">[Link]</a>
-        </td>
-    </tr>
-    <tr>
-        <td><img src="./images/QaTS.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Quantile-Adaptive Temperature Scaling for Confidence Calibration</strong></p1><br />
-            Omprakash Chakraborty, Leo Fillioux, Ismail Ben Ayed, <strong>Jose Dolz</strong> <br />
-            <em>ECCV 2026.</em>
-            <p><a href="https://arxiv.org/pdf/2606.21749">[PDF]</a>
-        </td>
-    </tr>
-    <tr>
-        <td><img src="./images/SoC.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>SoC: Semantic Orthogonal Calibration for Test-Time Prompt Tuning</strong></p1><br />
-            Leo Fillioux, Omprakash Chakraborty, Ismail Ben Ayed, Paul-Henry Cournède, Stergios Christodoulidis, Maria Vakalopoulou, <strong>Jose Dolz</strong> <br />
-            <em>CVPR 2026.</em>
-            <p><a href="https://arxiv.org/pdf/2601.08617">[PDF]</a>
-        </td>
-    </tr>
-    <tr>
-        <td><img src="./images/ORION.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>ORION: ORthonormal Text Encoding for Universal VLM AdaptatION</strong></p1><br />
-            Omprakash Chakraborty, <strong>Jose Dolz</strong>, Ismail Ben Ayed <br />
-            <em>CVPR 2026.</em>
-        </td>
-    </tr>
-    <tr>
-        <td><img src="./images/IMAX.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Information Maximization for Long-Tailed Semi-Supervised Domain Generalization</strong></p1><br />
-            Leo Fillioux, Omprakash Chakraborty, Quentin Gopée, Pierre Marza, Paul-Henry Cournède, Stergios Christodoulidis, Maria Vakalopoulou, Ismail Ben Ayed, <strong>Jose Dolz</strong> <br />
-            <em>MICCAI 2026.</em>
-            <p><a href="https://arxiv.org/pdf/2603.08434">[PDF]</a>
-        </td>
-    </tr>
-    <tr>
-        <td><img src="./images/LocAtViT.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Locallity-Attending Vision Transformer</strong></p1><br />
-            Sina Hajimiri, Farzad Beizaee, Fereshteh Shakeri, Christian Desrosiers, Ismail Ben Ayed, <strong>Jose Dolz</strong> <br />
-            <em>ICLR 2026.</em>
-            <p><a href="https://openreview.net/forum?id=KvEjv5klWi">[PDF]</a>
-        </td>
-    </tr>
+    <section id="research" class="block">
+      <h2>Research at a glance</h2>
+      <div class="graph-box">
+        <svg id="graph" viewBox="0 0 800 460" role="img" aria-label="Network of papers linked to research topics"></svg>
+        <div id="tip" class="tip" hidden></div>
+      </div>
+      <p class="caption">Every paper is a dot, linked to the topics it addresses. Darker dots are newer; ringed dots are orals and awards. Hover to read, click to open. Click a topic to list its papers.</p>
+      <div class="legend" id="legend"></div>
+    </section>
 
-    <tr>
-        <td><img src="./images/BayesAdapter.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>BayesAdapter: enhanced uncertainty estimation in CLIP few-shot adaptation
-</strong></p1><br />
-            Pablo Morales-Álvarez, Stergios Christodoulidis, Maria Vakalopoulou, Pablo Piantanida, <strong>Jose Dolz</strong> <br />
-            <em>IJCV 2026.</em>
-            <p><a href="https://link.springer.com/article/10.1007/s11263-025-02630-0">[PDF]</a>
-        </td>
-    </tr>
+    <section id="selected" class="block">
+      <div class="row-head">
+        <h2>Selected papers</h2>
+        <div class="arrows">
+          <button type="button" class="arrow" id="prev" aria-label="Previous papers">←</button>
+          <button type="button" class="arrow" id="next" aria-label="Next papers">→</button>
+        </div>
+      </div>
+      <div class="carousel" id="carousel">
+        <a class="card" href="https://neurips.cc/virtual/2026/loc/atlanta/poster/152303" target="_blank" rel="noopener">
+          <div class="card-img"><img src="images/CaCT.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <p class="card-meta"><span class="pill dark">NeurIPS</span> <span class="yr">2026</span> </p>
+            <h4>Class Adaptive Conformal Training</h4>
+            <p class="card-authors">Badr-Eddine Marani, Julio Silva-Rodríguez, Ismail Ben Ayed, Maria Vakalopoulou, Stergios Christodoulidis, <span class="me">Jose Dolz</span></p>
+            <span class="card-go">Read paper <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card" href="https://arxiv.org/pdf/2606.21749" target="_blank" rel="noopener">
+          <div class="card-img"><img src="images/QaTS.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <p class="card-meta"><span class="pill dark">ECCV</span> <span class="yr">2026</span> </p>
+            <h4>Quantile-Adaptive Temperature Scaling for Confidence Calibration</h4>
+            <p class="card-authors">Omprakash Chakraborty, Leo Fillioux, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <span class="card-go">Read paper <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card" href="https://arxiv.org/pdf/2602.19530" target="_blank" rel="noopener">
+          <div class="card-img"><img src="images/ORION.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <p class="card-meta"><span class="pill dark">CVPR</span> <span class="yr">2026</span> </p>
+            <h4>ORION: ORthonormal Text Encoding for Universal VLM AdaptatION</h4>
+            <p class="card-authors">Omprakash Chakraborty, <span class="me">Jose Dolz</span>, Ismail Ben Ayed</p>
+            <span class="card-go">Read paper <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card" href="https://arxiv.org/pdf/2507.07620" target="_blank" rel="noopener">
+          <div class="card-img"><img src="images/ViLU.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <p class="card-meta"><span class="pill dark">ICCV</span> <span class="yr">2025</span> </p>
+            <h4>ViLU: Learning Vision-Language Uncertainties for Failure Prediction</h4>
+            <p class="card-authors">Marc Lafon*, Yannis Karmim*, Julio Silva-Rodríguez, Paul Couairon, Clément Rambour, Raphaël Fournier-Sniehotta, Ismail Ben Ayed, <span class="me">Jose Dolz</span>, Nicolas Thome</p>
+            <span class="card-go">Read paper <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card" href="https://openaccess.thecvf.com/content/CVPR2025/papers/Silva-Rodriguez_Conformal_Prediction_for_Zero-Shot_Models_CVPR_2025_paper.pdf" target="_blank" rel="noopener">
+          <div class="card-img"><img src="images/Conf-OT.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <p class="card-meta"><span class="pill dark">CVPR</span> <span class="yr">2025</span> </p>
+            <h4>Conformal Prediction for Zero-Shot Models</h4>
+            <p class="card-authors">Julio Silva-Rodríguez, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <span class="card-go">Read paper <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card" href="https://arxiv.org/pdf/2312.12730" target="_blank" rel="noopener">
+          <div class="card-img"><img src="images/CLAP.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <p class="card-meta"><span class="pill dark">CVPR</span> <span class="yr">2024</span> </p>
+            <h4>A Closer Look at the Few-Shot Adaptation of Large Vision-Language Models</h4>
+            <p class="card-authors">Julio Silva-Rodríguez, Sina Hajimiri, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <span class="card-go">Read paper <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card" href="https://proceedings.neurips.cc/paper/2020/file/196f5641aa9dc87067da4ff90fd81e7b-Paper.pdf" target="_blank" rel="noopener">
+          <div class="card-img"><img src="images/TIM.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <p class="card-meta"><span class="pill dark">NeurIPS</span> <span class="yr">2020</span> </p>
+            <h4>Information Maximization for Few-Shot Learning</h4>
+            <p class="card-authors">Malik Boudiaf, Ziko Imtiaz Masud, Jérôme Rony, <span class="me">Jose Dolz</span>, Pablo Piantanida, Ismail Ben Ayed</p>
+            <span class="card-go">Read paper <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card" href="https://openreview.net/forum?id=S1gTA5VggE" target="_blank" rel="noopener">
+          <div class="card-img"><img src="images/surfaceloss.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <p class="card-meta"><span class="pill dark">MIDL</span> <span class="yr">2019</span> <span class="pill hl small">Oral · Best Paper Runner-up</span></p>
+            <h4>Boundary Loss for Highly Unbalanced Segmentation</h4>
+            <p class="card-authors">Hoel Kervadec, Jihene Bouchtiba, Christian Desrosiers, Eric Granger, <span class="me">Jose Dolz</span>, Ismail Ben Ayed</p>
+            <span class="card-go">Read paper <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+      </div>
+      <div class="progress"><span id="bar"></span></div>
+    </section>
 
-    <tr><td colspan="2"><h3>2025</h3></td></tr>
+    <section id="publications" class="block">
+      <h2>All publications</h2>
+      <p class="muted">Full list on <a href="https://scholar.google.com/citations?user=yHQIFFMAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>. * denotes equal contribution.</p>
+      <div class="filters" role="search">
+        <input id="q" type="search" placeholder="Search papers, authors, topics…" aria-label="Search publications">
+        <div class="chips" role="group" aria-label="Filter publications">
+          <button type="button" class="chip on" data-f="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-f="conf" aria-pressed="false">Conferences</button>
+          <button type="button" class="chip" data-f="journal" aria-pressed="false">Journals</button>
+          <button type="button" class="chip" data-f="hl" aria-pressed="false">Orals &amp; awards</button>
+        </div>
+        <p class="count" id="count" aria-live="polite">68 papers</p>
+      </div>
+      <div id="publist">
+      <section class="year" data-year="2026">
+        <h3 class="year-h">2026</h3>
+        <article class="pub" id="p0" data-kind="conf" data-hl="0" data-search="class adaptive conformal training badr-eddine marani, julio silva-rodríguez, ismail ben ayed, maria vakalopoulou, stergios christodoulidis, jose dolz neurips 2026 calibration &amp; uncertainty">
+          <img class="thumb" src="images/CaCT.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">NeurIPS 2026</span></p>
+            <h4 class="pub-title">Class Adaptive Conformal Training</h4>
+            <p class="pub-authors">Badr-Eddine Marani, Julio Silva-Rodríguez, Ismail Ben Ayed, Maria Vakalopoulou, Stergios Christodoulidis, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://neurips.cc/virtual/2026/loc/atlanta/poster/152303" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p1" data-kind="conf" data-hl="0" data-search="quantile-adaptive temperature scaling for confidence calibration omprakash chakraborty, leo fillioux, ismail ben ayed, jose dolz eccv 2026 calibration &amp; uncertainty">
+          <img class="thumb" src="images/QaTS.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">ECCV 2026</span></p>
+            <h4 class="pub-title">Quantile-Adaptive Temperature Scaling for Confidence Calibration</h4>
+            <p class="pub-authors">Omprakash Chakraborty, Leo Fillioux, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2606.21749" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p2" data-kind="conf" data-hl="0" data-search="soc: semantic orthogonal calibration for test-time prompt tuning leo fillioux, omprakash chakraborty, ismail ben ayed, paul-henry cournède, stergios christodoulidis, maria vakalopoulou, jose dolz cvpr 2026 vision-language models calibration &amp; uncertainty few-shot &amp; test-time">
+          <img class="thumb" src="images/SoC.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">CVPR 2026</span></p>
+            <h4 class="pub-title">SoC: Semantic Orthogonal Calibration for Test-Time Prompt Tuning</h4>
+            <p class="pub-authors">Leo Fillioux, Omprakash Chakraborty, Ismail Ben Ayed, Paul-Henry Cournède, Stergios Christodoulidis, Maria Vakalopoulou, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2601.08617" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p3" data-kind="conf" data-hl="0" data-search="orion: orthonormal text encoding for universal vlm adaptation omprakash chakraborty, jose dolz, ismail ben ayed cvpr 2026 vision-language models">
+          <img class="thumb" src="images/ORION.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">CVPR 2026</span></p>
+            <h4 class="pub-title">ORION: ORthonormal Text Encoding for Universal VLM AdaptatION</h4>
+            <p class="pub-authors">Omprakash Chakraborty, <span class="me">Jose Dolz</span>, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2602.19530" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/omchakrabarty/ORION" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p4" data-kind="conf" data-hl="0" data-search="information maximization for long-tailed semi-supervised domain generalization leo fillioux, omprakash chakraborty, quentin gopée, pierre marza, paul-henry cournède, stergios christodoulidis, maria vakalopoulou, ismail ben ayed, jose dolz miccai 2026 few-shot &amp; test-time weak &amp; semi supervision domain adaptation">
+          <img class="thumb" src="images/IMAX.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2026</span></p>
+            <h4 class="pub-title">Information Maximization for Long-Tailed Semi-Supervised Domain Generalization</h4>
+            <p class="pub-authors">Leo Fillioux, Omprakash Chakraborty, Quentin Gopée, Pierre Marza, Paul-Henry Cournède, Stergios Christodoulidis, Maria Vakalopoulou, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2603.08434" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p5" data-kind="conf" data-hl="0" data-search="locality-attending vision transformer sina hajimiri, farzad beizaee, fereshteh shakeri, christian desrosiers, ismail ben ayed, jose dolz iclr 2026 segmentation">
+          <img class="thumb" src="images/LocAtViT.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">ICLR 2026</span></p>
+            <h4 class="pub-title">Locality-Attending Vision Transformer</h4>
+            <p class="pub-authors">Sina Hajimiri, Farzad Beizaee, Fereshteh Shakeri, Christian Desrosiers, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://openreview.net/forum?id=KvEjv5klWi" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p6" data-kind="journal" data-hl="0" data-search="bayesadapter: enhanced uncertainty estimation in clip few-shot adaptation pablo morales-álvarez, stergios christodoulidis, maria vakalopoulou, pablo piantanida, jose dolz ijcv 2026 vision-language models calibration &amp; uncertainty few-shot &amp; test-time">
+          <img class="thumb" src="images/BayesAdapter.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">IJCV 2026</span></p>
+            <h4 class="pub-title">BayesAdapter: Enhanced Uncertainty Estimation in CLIP Few-Shot Adaptation</h4>
+            <p class="pub-authors">Pablo Morales-Álvarez, Stergios Christodoulidis, Maria Vakalopoulou, Pablo Piantanida, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://link.springer.com/article/10.1007/s11263-025-02630-0" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+      </section>
+      <section class="year" data-year="2025">
+        <h3 class="year-h">2025</h3>
+        <article class="pub" id="p7" data-kind="conf" data-hl="0" data-search="vilu: learning vision-language uncertainties for failure prediction marc lafon*, yannis karmim*, julio silva-rodríguez, paul couairon, clément rambour, raphaël fournier-sniehotta, ismail ben ayed, jose dolz, nicolas thome iccv 2025 vision-language models calibration &amp; uncertainty">
+          <img class="thumb" src="images/ViLU.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">ICCV 2025</span></p>
+            <h4 class="pub-title">ViLU: Learning Vision-Language Uncertainties for Failure Prediction</h4>
+            <p class="pub-authors">Marc Lafon*, Yannis Karmim*, Julio Silva-Rodríguez, Paul Couairon, Clément Rambour, Raphaël Fournier-Sniehotta, Ismail Ben Ayed, <span class="me">Jose Dolz</span>, Nicolas Thome</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2507.07620" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/ykrmm/ViLU" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p8" data-kind="conf" data-hl="0" data-search="trustworthy few-shot transfer of medical vlms through split conformal prediction julio silva-rodríguez, ismail ben ayed, jose dolz miccai 2025 vision-language models calibration &amp; uncertainty few-shot &amp; test-time">
+          <img class="thumb" src="images/SCA-T.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2025</span></p>
+            <h4 class="pub-title">Trustworthy Few-Shot Transfer of Medical VLMs through Split Conformal Prediction</h4>
+            <p class="pub-authors">Julio Silva-Rodríguez, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2506.17503" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/jusiro/SCA-T" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p9" data-kind="conf" data-hl="0" data-search="reflect: rectified flows for efficient brain anomaly correction transport farzad beizaee, sina hajimiri, ismail ben ayed, gregory lodygensky, christian desrosiers, jose dolz miccai 2025 anomaly detection">
+          <img class="thumb" src="images/REFLECT.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2025</span></p>
+            <h4 class="pub-title">REFLECT: Rectified Flows for Efficient Brain Anomaly Correction Transport</h4>
+            <p class="pub-authors">Farzad Beizaee, Sina Hajimiri, Ismail Ben Ayed, Gregory Lodygensky, Christian Desrosiers, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2508.02889" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/farzad-bz/REFLECT" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p10" data-kind="conf" data-hl="0" data-search="regularized low-rank adaptation for few-shot organ segmentation ghassen baklouti, julio silva-rodríguez, jose dolz, houda bahig, ismail ben ayed miccai 2025 few-shot &amp; test-time segmentation">
+          <img class="thumb" src="images/ARENA.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2025</span></p>
+            <h4 class="pub-title">Regularized Low-Rank Adaptation for Few-Shot Organ Segmentation</h4>
+            <p class="pub-authors">Ghassen Baklouti, Julio Silva-Rodríguez, <span class="me">Jose Dolz</span>, Houda Bahig, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2507.15793" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/ghassenbaklouti/ARENA" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p11" data-kind="conf" data-hl="1" data-search="few-shot, now for real: medical vlms adaptation without balanced sets or validation julio silva-rodríguez, fereshteh shakeri, houda bahig, jose dolz, ismail ben ayed miccai 2025 vision-language models few-shot &amp; test-time">
+          <img class="thumb" src="images/SS-Text.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2025</span><span class="pill hl">Early Accept</span></p>
+            <h4 class="pub-title">Few-Shot, Now for Real: Medical VLMs Adaptation without Balanced Sets or Validation</h4>
+            <p class="pub-authors">Julio Silva-Rodríguez, Fereshteh Shakeri, Houda Bahig, <span class="me">Jose Dolz</span>, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2506.17500" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/jusiro/SS-Text" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p12" data-kind="conf" data-hl="0" data-search="conformal prediction for zero-shot models julio silva-rodríguez, ismail ben ayed, jose dolz cvpr 2025 calibration &amp; uncertainty">
+          <img class="thumb" src="images/Conf-OT.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">CVPR 2025</span></p>
+            <h4 class="pub-title">Conformal Prediction for Zero-Shot Models</h4>
+            <p class="pub-authors">Julio Silva-Rodríguez, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://openaccess.thecvf.com/content/CVPR2025/papers/Silva-Rodriguez_Conformal_Prediction_for_Zero-Shot_Models_CVPR_2025_paper.pdf" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://jusiro.github.io/projects/confot" target="_blank" rel="noopener">Project <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p13" data-kind="conf" data-hl="0" data-search="correcting deviations from normality: a reformulated diffusion model for multi-class unsupervised anomaly detection farzad beizaee, gregory a. lodygensky, christian desrosiers, jose dolz cvpr 2025 anomaly detection">
+          <img class="thumb" src="images/DeCo-Diff.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">CVPR 2025</span></p>
+            <h4 class="pub-title">Correcting Deviations from Normality: A Reformulated Diffusion Model for Multi-Class Unsupervised Anomaly Detection</h4>
+            <p class="pub-authors">Farzad Beizaee, Gregory A. Lodygensky, Christian Desrosiers, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2503.19357" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/farzad-bz/DeCo-Diff" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p14" data-kind="conf" data-hl="1" data-search="full conformal adaptation of medical vision-language models julio silva-rodríguez, leo fillioux, paul-henry cournède, maria vakalopoulou, stergios christodoulidis, ismail ben ayed, jose dolz ipmi 2025 vision-language models calibration &amp; uncertainty">
+          <img class="thumb" src="images/SCP.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">IPMI 2025</span><span class="pill hl">Oral</span></p>
+            <h4 class="pub-title">Full Conformal Adaptation of Medical Vision-Language Models</h4>
+            <p class="pub-authors">Julio Silva-Rodríguez, Leo Fillioux, Paul-Henry Cournède, Maria Vakalopoulou, Stergios Christodoulidis, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2506.06076" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p15" data-kind="conf" data-hl="0" data-search="a reality check of vision-language pre-training in radiology: have we progressed using text? julio silva-rodríguez, jose dolz, ismail ben ayed ipmi 2025 vision-language models">
+          <img class="thumb" src="images/DLILP.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">IPMI 2025</span></p>
+            <h4 class="pub-title">A Reality Check of Vision-Language Pre-training in Radiology: Have We Progressed Using Text?</h4>
+            <p class="pub-authors">Julio Silva-Rodríguez, <span class="me">Jose Dolz</span>, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2504.05227" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/jusiro/DLILP" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p16" data-kind="conf" data-hl="0" data-search="mad-ad: masked diffusion for unsupervised brain anomaly detection farzad beizaee, gregory a. lodygensky, christian desrosiers, jose dolz ipmi 2025 anomaly detection">
+          <img class="thumb" src="images/MAD-AD.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">IPMI 2025</span></p>
+            <h4 class="pub-title">MAD-AD: Masked Diffusion for Unsupervised Brain Anomaly Detection</h4>
+            <p class="pub-authors">Farzad Beizaee, Gregory A. Lodygensky, Christian Desrosiers, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2502.16943" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/farzad-bz/MAD-AD" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p17" data-kind="journal" data-hl="0" data-search="neighbor-aware calibration of segmentation networks with penalty-based constraints balamurali murugesan, sukesh adiga vasudeva, bingyuan liu, hervé lombaert, ismail ben ayed, jose dolz media 2025 calibration &amp; uncertainty segmentation">
+          <img class="thumb" src="images/NACL-MedIA.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">MedIA 2025</span></p>
+            <h4 class="pub-title">Neighbor-Aware Calibration of Segmentation Networks with Penalty-Based Constraints</h4>
+            <p class="pub-authors">Balamurali Murugesan, Sukesh Adiga Vasudeva, Bingyuan Liu, Hervé Lombaert, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://www.sciencedirect.com/science/article/pii/S1361841525000490" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/Bala93/MarginLoss" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p18" data-kind="journal" data-hl="0" data-search="harmonizing flows: leveraging normalizing flows for unsupervised and source-free mri harmonization farzad beizaee, gregory a. lodygensky, chris l. adamson, deanne k. thompson, jeanie l.y. cheong, alicia j. spittle, peter j. anderson, christian desrosiers, jose dolz media 2025 domain adaptation">
+          <img class="thumb" src="images/H-Flows.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">MedIA 2025</span></p>
+            <h4 class="pub-title">Harmonizing Flows: Leveraging Normalizing Flows for Unsupervised and Source-Free MRI Harmonization</h4>
+            <p class="pub-authors">Farzad Beizaee, Gregory A. Lodygensky, Chris L. Adamson, Deanne K. Thompson, Jeanie L.Y. Cheong, Alicia J. Spittle, Peter J. Anderson, Christian Desrosiers, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://www.sciencedirect.com/science/article/pii/S1361841525000313" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/farzad-bz/Harmonizing-Flows" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p19" data-kind="journal" data-hl="0" data-search="a foundation language-image model of the retina (flair): encoding expert knowledge in text supervision julio silva-rodríguez, hadi chakor, riadh kobbi, jose dolz, ismail ben ayed media 2025 vision-language models">
+          <img class="thumb" src="images/FLAIR.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">MedIA 2025</span></p>
+            <h4 class="pub-title">A Foundation Language-Image Model of the Retina (FLAIR): Encoding Expert Knowledge in Text Supervision</h4>
+            <p class="pub-authors">Julio Silva-Rodríguez, Hadi Chakor, Riadh Kobbi, <span class="me">Jose Dolz</span>, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://www.sciencedirect.com/science/article/pii/S1361841524002822" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/jusiro/FLAIR" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+      </section>
+      <section class="year" data-year="2024">
+        <h3 class="year-h">2024</h3>
+        <article class="pub" id="p20" data-kind="conf" data-hl="0" data-search="robust calibration of large vision-language adapters balamurali murugesan, julio silva-rodríguez, ismail ben ayed, jose dolz eccv 2024 vision-language models calibration &amp; uncertainty">
+          <img class="thumb" src="images/SaLS.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">ECCV 2024</span></p>
+            <h4 class="pub-title">Robust Calibration of Large Vision-Language Adapters</h4>
+            <p class="pub-authors">Balamurali Murugesan, Julio Silva-Rodríguez, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2407.13588" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/Bala93/CLIPCalib" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p21" data-kind="conf" data-hl="1" data-search="class and region-adaptive constraints for network calibration balamurali murugesan, julio silva-rodríguez, ismail ben ayed, jose dolz miccai 2024 calibration &amp; uncertainty">
+          <img class="thumb" src="images/CRAC.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2024</span><span class="pill hl">Early Accept</span></p>
+            <h4 class="pub-title">Class and Region-Adaptive Constraints for Network Calibration</h4>
+            <p class="pub-authors">Balamurali Murugesan, Julio Silva-Rodríguez, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2409.03868" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/Bala93/CRac/" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p22" data-kind="conf" data-hl="1" data-search="few-shot adaptation of medical vision-language models fereshteh shakeri, yunshi huang, julio silva-rodríguez, houda bahig, an tang, jose dolz, ismail ben ayed miccai 2024 vision-language models few-shot &amp; test-time">
+          <img class="thumb" src="images/Med-VLM.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2024</span><span class="pill hl">Early Accept</span></p>
+            <h4 class="pub-title">Few-shot Adaptation of Medical Vision-Language Models</h4>
+            <p class="pub-authors">Fereshteh Shakeri, Yunshi Huang, Julio Silva-Rodríguez, Houda Bahig, An Tang, <span class="me">Jose Dolz</span>, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2403.12364" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/FereshteShakeri/few-shot-MedVLMs" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p23" data-kind="conf" data-hl="0" data-search="a closer look at the few-shot adaptation of large vision-language models julio silva-rodríguez, sina hajimiri, ismail ben ayed, jose dolz cvpr 2024 vision-language models few-shot &amp; test-time">
+          <img class="thumb" src="images/CLAP.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">CVPR 2024</span></p>
+            <h4 class="pub-title">A Closer Look at the Few-Shot Adaptation of Large Vision-Language Models</h4>
+            <p class="pub-authors">Julio Silva-Rodríguez, Sina Hajimiri, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2312.12730" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/jusiro/CLAP" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p24" data-kind="conf" data-hl="0" data-search="lp++: a surprisingly strong linear probe for few-shot clip yunshi huang, fereshteh shakeri, jose dolz, malik boudiaf, houda bahig, ismail ben ayed cvpr 2024 vision-language models few-shot &amp; test-time">
+          <img class="thumb" src="images/LPPlusPLus.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">CVPR 2024</span></p>
+            <h4 class="pub-title">LP++: A Surprisingly Strong Linear Probe for Few-Shot CLIP</h4>
+            <p class="pub-authors">Yunshi Huang, Fereshteh Shakeri, <span class="me">Jose Dolz</span>, Malik Boudiaf, Houda Bahig, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2404.02285" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/FereshteShakeri/FewShot-CLIP-Strong-Baseline" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p25" data-kind="journal" data-hl="0" data-search="do we really need dice? the hidden region-size biases of segmentation losses bingyuan liu, jose dolz, adrian galdran, riadh kobbi, ismail ben ayed media 2024 segmentation">
+          <img class="thumb" src="images/Dice-Region.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">MedIA 2024</span></p>
+            <h4 class="pub-title">Do We Really Need Dice? The Hidden Region-Size Biases of Segmentation Losses</h4>
+            <p class="pub-authors">Bingyuan Liu, <span class="me">Jose Dolz</span>, Adrian Galdran, Riadh Kobbi, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2104.08717" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/by-liu/SegLossBias" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p26" data-kind="journal" data-hl="0" data-search="anatomically-aware uncertainty for semi-supervised image segmentation sukesh adiga vasudeva, jose dolz, hervé lombaert media 2024 calibration &amp; uncertainty weak &amp; semi supervision segmentation">
+          <img class="thumb" src="images/Anat.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">MedIA 2024</span></p>
+            <h4 class="pub-title">Anatomically-Aware Uncertainty for Semi-Supervised Image Segmentation</h4>
+            <p class="pub-authors">Sukesh Adiga Vasudeva, <span class="me">Jose Dolz</span>, Hervé Lombaert</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2310.16099" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/adigasu/Anatomically-aware_Uncertainty_for_Semi-supervised_Segmentation" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+      </section>
+      <section class="year" data-year="2023">
+        <h3 class="year-h">2023</h3>
+        <article class="pub" id="p27" data-kind="conf" data-hl="0" data-search="parametric information maximization for generalized category discovery florent chiaroni, jose dolz, ziko imtiaz masud, amar mitiche, ismail ben ayed iccv 2023 few-shot &amp; test-time">
+          <img class="thumb" src="images/PIM.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">ICCV 2023</span></p>
+            <h4 class="pub-title">Parametric Information Maximization for Generalized Category Discovery</h4>
+            <p class="pub-authors">Florent Chiaroni, <span class="me">Jose Dolz</span>, Ziko Imtiaz Masud, Amar Mitiche, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2212.00334" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p28" data-kind="conf" data-hl="0" data-search="trust your neighbours: penalty-based constraints for model calibration balamurali murugesan, sukesh adiga vasudeva, bingyuan liu, hervé lombaert, ismail ben ayed, jose dolz miccai 2023 calibration &amp; uncertainty">
+          <img class="thumb" src="images/Trust.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2023</span></p>
+            <h4 class="pub-title">Trust Your Neighbours: Penalty-Based Constraints for Model Calibration</h4>
+            <p class="pub-authors">Balamurali Murugesan, Sukesh Adiga Vasudeva, Bingyuan Liu, Hervé Lombaert, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2303.06268" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/Bala93/MarginLoss" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p29" data-kind="conf" data-hl="0" data-search="maximum entropy on erroneous predictions (meep): improving model calibration for medical image segmentation agostina larrazabal, césar martínez, jose dolz*, enzo ferrante* miccai 2023 calibration &amp; uncertainty segmentation">
+          <img class="thumb" src="images/MEEP.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2023</span></p>
+            <h4 class="pub-title">Maximum Entropy on Erroneous Predictions (MEEP): Improving Model Calibration for Medical Image Segmentation</h4>
+            <p class="pub-authors">Agostina Larrazabal, César Martínez, <span class="me">Jose Dolz*</span>, Enzo Ferrante*</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2112.12218" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p30" data-kind="conf" data-hl="0" data-search="a strong baseline for generalized few-shot semantic segmentation sina hajimiri, malik boudiaf, ismail ben ayed, jose dolz cvpr 2023 few-shot &amp; test-time segmentation">
+          <img class="thumb" src="images/DIAM.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">CVPR 2023</span></p>
+            <h4 class="pub-title">A Strong Baseline for Generalized Few-Shot Semantic Segmentation</h4>
+            <p class="pub-authors">Sina Hajimiri, Malik Boudiaf, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2211.14126" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/sinahmr/DIaM" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p31" data-kind="conf" data-hl="0" data-search="class adaptive network calibration bingyuan liu, jérôme rony, adrian galdran, jose dolz, ismail ben ayed cvpr 2023 calibration &amp; uncertainty">
+          <img class="thumb" src="images/CALS.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">CVPR 2023</span></p>
+            <h4 class="pub-title">Class Adaptive Network Calibration</h4>
+            <p class="pub-authors">Bingyuan Liu, Jérôme Rony, Adrian Galdran, <span class="me">Jose Dolz</span>, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2211.15088" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/by-liu/CALS" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p32" data-kind="conf" data-hl="1" data-search="harmonizing flows: unsupervised mr harmonization based on normalizing flows farzad beizaee, christian desrosiers, gregory a. lodygensky, jose dolz ipmi 2023 domain adaptation">
+          <img class="thumb" src="images/IPMI-NF.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">IPMI 2023</span><span class="pill hl">Oral</span></p>
+            <h4 class="pub-title">Harmonizing Flows: Unsupervised MR Harmonization Based on Normalizing Flows</h4>
+            <p class="pub-authors">Farzad Beizaee, Christian Desrosiers, Gregory A. Lodygensky, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2301.11551" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/farzad-bz/Harmonizing-Flows" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p33" data-kind="conf" data-hl="1" data-search="mixup-privacy: a simple yet effective approach for privacy-preserving segmentation bach ngoc kim, jose dolz, pierre-marc jodoin, christian desrosiers ipmi 2023 privacy segmentation">
+          <img class="thumb" src="images/IPMI-MixUP.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">IPMI 2023</span><span class="pill hl">Oral</span></p>
+            <h4 class="pub-title">Mixup-Privacy: A Simple yet Effective Approach for Privacy-Preserving Segmentation</h4>
+            <p class="pub-authors">Bach Ngoc Kim, <span class="me">Jose Dolz</span>, Pierre-Marc Jodoin, Christian Desrosiers</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2305.13756" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p34" data-kind="journal" data-hl="0" data-search="calibrating segmentation networks with margin-based label smoothing balamurali murugesan, bingyuan liu, adrian galdran, ismail ben ayed, jose dolz media 2023 calibration &amp; uncertainty segmentation">
+          <img class="thumb" src="images/MedIA-MbLS.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">MedIA 2023</span></p>
+            <h4 class="pub-title">Calibrating Segmentation Networks with Margin-Based Label Smoothing</h4>
+            <p class="pub-authors">Balamurali Murugesan, Bingyuan Liu, Adrian Galdran, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2209.09641" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/Bala93/MarginLoss" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p35" data-kind="conf" data-hl="1" data-search="geols: geodesic label smoothing for image segmentation sukesh adiga vasudeva, jose dolz, hervé lombaert midl 2023 segmentation">
+          <img class="thumb" src="images/GeoLS.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MIDL 2023</span><span class="pill hl">Oral</span></p>
+            <h4 class="pub-title">GeoLS: Geodesic Label Smoothing for Image Segmentation</h4>
+            <p class="pub-authors">Sukesh Adiga Vasudeva, <span class="me">Jose Dolz</span>, Hervé Lombaert</p>
+            <p class="pub-links"><a class="lnk" href="https://openreview.net/pdf?id=mTIP1bkmR0q" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p36" data-kind="journal" data-hl="0" data-search="segmentation with mixed supervision: confidence maximization helps knowledge distillation bingyuan liu, christian desrosiers, ismail ben ayed, jose dolz media 2023 weak &amp; semi supervision segmentation">
+          <img class="thumb" src="images/mixedMedIA.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">MedIA 2023</span></p>
+            <h4 class="pub-title">Segmentation with Mixed Supervision: Confidence Maximization Helps Knowledge Distillation</h4>
+            <p class="pub-authors">Bingyuan Liu, Christian Desrosiers, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://www.sciencedirect.com/science/article/abs/pii/S1361841522002985" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/by-liu/ConfKD" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+      </section>
+      <section class="year" data-year="2022">
+        <h3 class="year-h">2022</h3>
+        <article class="pub" id="p37" data-kind="journal" data-hl="0" data-search="constrained unsupervised anomaly segmentation julio silva-rodríguez, valery naranjo, jose dolz media 2022 anomaly detection segmentation">
+          <img class="thumb" src="images/unsupMedIA.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">MedIA 2022</span></p>
+            <h4 class="pub-title">Constrained Unsupervised Anomaly Segmentation</h4>
+            <p class="pub-authors">Julio Silva-Rodríguez, Valery Naranjo, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://www.sciencedirect.com/science/article/pii/S1361841522001736" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/jusiro/constrained_anomaly_segmentation/" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p38" data-kind="journal" data-hl="0" data-search="source-free domain adaptation for image segmentation mathilde bateson, hoel kervadec, jose dolz, hervé lombaert, ismail ben ayed media 2022 domain adaptation segmentation">
+          <img class="thumb" src="images/SourceFreeMedIA.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">MedIA 2022</span></p>
+            <h4 class="pub-title">Source-Free Domain Adaptation for Image Segmentation</h4>
+            <p class="pub-authors">Mathilde Bateson, Hoel Kervadec, <span class="me">Jose Dolz</span>, Hervé Lombaert, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://www.sciencedirect.com/science/article/pii/S1361841522002456" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/mathilde-b/SFDA" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p39" data-kind="conf" data-hl="0" data-search="leveraging labeling representations in uncertainty-based semi-supervised segmentation sukesh adiga vasudeva, jose dolz, hervé lombaert miccai 2022 calibration &amp; uncertainty weak &amp; semi supervision segmentation">
+          <img class="thumb" src="images/MICCAI-Shape.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2022</span></p>
+            <h4 class="pub-title">Leveraging Labeling Representations in Uncertainty-Based Semi-Supervised Segmentation</h4>
+            <p class="pub-authors">Sukesh Adiga Vasudeva, <span class="me">Jose Dolz</span>, Hervé Lombaert</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2203.05682" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p40" data-kind="conf" data-hl="0" data-search="the devil is in the margin: margin-based label smoothing for network calibration bingyuan liu, ismail ben ayed, adrian galdran, jose dolz cvpr 2022 calibration &amp; uncertainty">
+          <img class="thumb" src="images/ConsLS.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">CVPR 2022</span></p>
+            <h4 class="pub-title">The Devil is in the Margin: Margin-Based Label Smoothing for Network Calibration</h4>
+            <p class="pub-authors">Bingyuan Liu, Ismail Ben Ayed, Adrian Galdran, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2111.15430" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/by-liu/MbLS" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p41" data-kind="journal" data-hl="0" data-search="weakly supervised segmentation with cross-modality equivariant constraints gaurav patel, jose dolz media 2022 weak &amp; semi supervision segmentation">
+          <img class="thumb" src="images/WeaklyConsCAM.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">MedIA 2022</span></p>
+            <h4 class="pub-title">Weakly Supervised Segmentation with Cross-Modality Equivariant Constraints</h4>
+            <p class="pub-authors">Gaurav Patel, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2104.02488" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/gaurav104/WSS-CMER" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+      </section>
+      <section class="year" data-year="2021">
+        <h3 class="year-h">2021</h3>
+        <article class="pub" id="p42" data-kind="conf" data-hl="0" data-search="few-shot segmentation without meta-learning: a good transductive inference is all you need? malik boudiaf, hoel kervadec, ziko imtiaz masud, pablo piantanida, ismail ben ayed, jose dolz cvpr 2021 few-shot &amp; test-time segmentation">
+          <img class="thumb" src="images/RePRI.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">CVPR 2021</span></p>
+            <h4 class="pub-title">Few-Shot Segmentation Without Meta-Learning: A Good Transductive Inference Is All You Need?</h4>
+            <p class="pub-authors">Malik Boudiaf, Hoel Kervadec, Ziko Imtiaz Masud, Pablo Piantanida, Ismail Ben Ayed, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2012.06166" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/mboudiaf/RePRI-for-Few-Shot-Segmentation" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p43" data-kind="conf" data-hl="0" data-search="looking at the whole picture: constrained unsupervised anomaly segmentation julio silva-rodríguez, valery naranjo, jose dolz bmvc 2021 anomaly detection segmentation">
+          <img class="thumb" src="images/ConstrainedUns.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">BMVC 2021</span></p>
+            <h4 class="pub-title">Looking at the Whole Picture: Constrained Unsupervised Anomaly Segmentation</h4>
+            <p class="pub-authors">Julio Silva-Rodríguez, Valery Naranjo, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2109.00482" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/cvblab/anomaly_localization_vae_gcams" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p44" data-kind="conf" data-hl="0" data-search="privacy preserving for medical image analysis via non-linear deformation proxy bach ngoc kim, jose dolz, christian desrosiers, pierre-marc jodoin bmvc 2021 privacy">
+          <img class="thumb" src="images/PrivacyBMVC.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">BMVC 2021</span></p>
+            <h4 class="pub-title">Privacy Preserving for Medical Image Analysis via Non-Linear Deformation Proxy</h4>
+            <p class="pub-authors">Bach Ngoc Kim, <span class="me">Jose Dolz</span>, Christian Desrosiers, Pierre-Marc Jodoin</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2011.12835" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p45" data-kind="conf" data-hl="0" data-search="teach me to segment with mixed supervision: confident students become masters jose dolz, christian desrosiers, ismail ben ayed ipmi 2021 weak &amp; semi supervision">
+          <img class="thumb" src="images/TeachMe.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">IPMI 2021</span></p>
+            <h4 class="pub-title">Teach Me to Segment with Mixed Supervision: Confident Students Become Masters</h4>
+            <p class="pub-authors"><span class="me">Jose Dolz</span>, Christian Desrosiers, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2012.08051" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/josedolz/MSL-student-becomes-master" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p46" data-kind="conf" data-hl="1" data-search="orthogonal ensemble networks for biomedical image segmentation agostina larrazabal, césar martínez, jose dolz, enzo ferrante miccai 2021 segmentation">
+          <img class="thumb" src="images/orthogonal.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2021</span><span class="pill hl">Oral</span></p>
+            <h4 class="pub-title">Orthogonal Ensemble Networks for Biomedical Image Segmentation</h4>
+            <p class="pub-authors">Agostina Larrazabal, César Martínez, <span class="me">Jose Dolz</span>, Enzo Ferrante</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2105.10827" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/agosl/Orthogonal_Ensemble_Networks" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p47" data-kind="journal" data-hl="0" data-search="deep interpretable classification and weakly-supervised segmentation of histology images via max-min uncertainty soufiane belharbi, jérôme rony, jose dolz, ismail ben ayed, luke mccaffrey, eric granger tmi 2021 calibration &amp; uncertainty weak &amp; semi supervision segmentation">
+          <img class="thumb" src="images/minmax_Entropy.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">TMI 2021</span></p>
+            <h4 class="pub-title">Deep Interpretable Classification and Weakly-Supervised Segmentation of Histology Images via Max-Min Uncertainty</h4>
+            <p class="pub-authors">Soufiane Belharbi, Jérôme Rony, <span class="me">Jose Dolz</span>, Ismail Ben Ayed, Luke McCaffrey, Eric Granger</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2011.07221" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/sbelharbi/deep-wsl-histo-min-max-uncertainty" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p48" data-kind="journal" data-hl="0" data-search="constrained domain adaptation for image segmentation mathilde bateson, jose dolz, hoel kervadec, hervé lombaert, ismail ben ayed tmi 2021 domain adaptation segmentation">
+          <img class="thumb" src="images/contrained_uda.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">TMI 2021</span></p>
+            <h4 class="pub-title">Constrained Domain Adaptation for Image Segmentation</h4>
+            <p class="pub-authors">Mathilde Bateson, <span class="me">Jose Dolz</span>, Hoel Kervadec, Hervé Lombaert, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/1908.02996" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/mathilde-b/CDA" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p49" data-kind="journal" data-hl="0" data-search="privacy-net: an adversarial approach for identity-obfuscated segmentation of medical images bach ngoc kim, jose dolz, pierre-marc jodoin, christian desrosiers tmi 2021 privacy segmentation">
+          <img class="thumb" src="images/PrivacyNet.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">TMI 2021</span></p>
+            <h4 class="pub-title">Privacy-Net: An Adversarial Approach for Identity-Obfuscated Segmentation of Medical Images</h4>
+            <p class="pub-authors">Bach Ngoc Kim, <span class="me">Jose Dolz</span>, Pierre-Marc Jodoin, Christian Desrosiers</p>
+            <p class="pub-links"><a class="lnk" href="https://ieeexplore.ieee.org/abstract/document/9376890" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p50" data-kind="conf" data-hl="1" data-search="beyond pixel-wise supervision: semantic segmentation with higher-order shape descriptors hoel kervadec, houda bahig, laurent letourneau-guillon, jose dolz, ismail ben ayed midl 2021 weak &amp; semi supervision segmentation">
+          <img class="thumb" src="images/beyond.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MIDL 2021</span><span class="pill hl">Oral · Best Paper Award</span></p>
+            <h4 class="pub-title">Beyond Pixel-Wise Supervision: Semantic Segmentation with Higher-Order Shape Descriptors</h4>
+            <p class="pub-authors">Hoel Kervadec, Houda Bahig, Laurent Letourneau-Guillon, <span class="me">Jose Dolz</span>, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://2021.midl.io/proceedings/kervadec21.pdf" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/hkervadec/shape_descriptors" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p51" data-kind="conf" data-hl="0" data-search="on the texture bias for few-shot cnn segmentation reza azad, abdur fayjie, claude kauffman, ismail ben ayed, marco pedersoli, jose dolz wacv 2021 few-shot &amp; test-time segmentation">
+          <img class="thumb" src="images/fewshot_texture.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">WACV 2021</span></p>
+            <h4 class="pub-title">On the Texture Bias for Few-Shot CNN Segmentation</h4>
+            <p class="pub-authors">Reza Azad, Abdur Fayjie, Claude Kauffman, Ismail Ben Ayed, Marco Pedersoli, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2003.04052" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/rezazad68/fewshot-segmentation" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+      </section>
+      <section class="year" data-year="2020">
+        <h3 class="year-h">2020</h3>
+        <article class="pub" id="p52" data-kind="conf" data-hl="0" data-search="information maximization for few-shot learning malik boudiaf, ziko imtiaz masud, jérôme rony, jose dolz, pablo piantanida, ismail ben ayed neurips 2020 few-shot &amp; test-time">
+          <img class="thumb" src="images/TIM.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">NeurIPS 2020</span></p>
+            <h4 class="pub-title">Information Maximization for Few-Shot Learning</h4>
+            <p class="pub-authors">Malik Boudiaf, Ziko Imtiaz Masud, Jérôme Rony, <span class="me">Jose Dolz</span>, Pablo Piantanida, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://proceedings.neurips.cc/paper/2020/file/196f5641aa9dc87067da4ff90fd81e7b-Paper.pdf" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/mboudiaf/TIM" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p53" data-kind="conf" data-hl="0" data-search="laplacian regularized few-shot learning imtiaz ziko, jose dolz, eric granger, ismail ben ayed icml 2020 few-shot &amp; test-time">
+          <img class="thumb" src="images/laplacianshot.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">ICML 2020</span></p>
+            <h4 class="pub-title">Laplacian Regularized Few-Shot Learning</h4>
+            <p class="pub-authors">Imtiaz Ziko, <span class="me">Jose Dolz</span>, Eric Granger, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/abs/2006.15486" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/imtiazziko/LaplacianShot" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p54" data-kind="conf" data-hl="0" data-search="source-relaxed domain adaptation for image segmentation mathilde bateson, hoel kervadec, jose dolz, hervé lombaert, ismail ben ayed miccai 2020 domain adaptation segmentation">
+          <img class="thumb" src="images/sourcefree.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2020</span></p>
+            <h4 class="pub-title">Source-Relaxed Domain Adaptation for Image Segmentation</h4>
+            <p class="pub-authors">Mathilde Bateson, Hoel Kervadec, <span class="me">Jose Dolz</span>, Hervé Lombaert, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2005.03697" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/SRDAMICCAI/SRDA" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p55" data-kind="conf" data-hl="0" data-search="cost-sensitive regularization for diabetic retinopathy grading from eye fundus images adrian galdran, jose dolz, hadi chakor, hervé lombaert, ismail ben ayed miccai 2020 segmentation">
+          <img class="thumb" src="images/Cost-MICCAI.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2020</span></p>
+            <h4 class="pub-title">Cost-Sensitive Regularization for Diabetic Retinopathy Grading from Eye Fundus Images</h4>
+            <p class="pub-authors">Adrian Galdran, <span class="me">Jose Dolz</span>, Hadi Chakor, Hervé Lombaert, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/abs/2010.00291" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/agaldran/cost_sensitive_loss_classification" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p56" data-kind="conf" data-hl="0" data-search="bounding boxes for weakly supervised segmentation: global constraints get close to full supervision hoel kervadec, jose dolz, shanshan wang, eric granger, ismail ben ayed midl 2020 weak &amp; semi supervision segmentation">
+          <img class="thumb" src="images/BBoxConstraints.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MIDL 2020</span></p>
+            <h4 class="pub-title">Bounding Boxes for Weakly Supervised Segmentation: Global Constraints Get Close to Full Supervision</h4>
+            <p class="pub-authors">Hoel Kervadec, <span class="me">Jose Dolz</span>, Shanshan Wang, Eric Granger, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/2004.06816" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/LIVIAETS/boxes_tightness_prior" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+      </section>
+      <section class="year" data-year="2019">
+        <h3 class="year-h">2019</h3>
+        <article class="pub" id="p57" data-kind="journal" data-hl="0" data-search="multi-scale self-guided attention for medical image segmentation ashish sinha, jose dolz ieee jbhi 2019 segmentation">
+          <img class="thumb" src="images/JBHI_Image_Jose.jpg" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">IEEE JBHI 2019</span></p>
+            <h4 class="pub-title">Multi-Scale Self-Guided Attention for Medical Image Segmentation</h4>
+            <p class="pub-authors">Ashish Sinha, <span class="me">Jose Dolz</span></p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/1906.02849" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/sinAshish/Multi-Scale-Attention" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p58" data-kind="conf" data-hl="0" data-search="curriculum semi-supervised segmentation hoel kervadec, jose dolz, eric granger, ismail ben ayed miccai 2019 weak &amp; semi supervision segmentation">
+          <img class="thumb" src="images/Curriculum.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2019</span></p>
+            <h4 class="pub-title">Curriculum Semi-Supervised Segmentation</h4>
+            <p class="pub-authors">Hoel Kervadec, <span class="me">Jose Dolz</span>, Eric Granger, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/1904.05236" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/LIVIAETS/surface-loss" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p59" data-kind="conf" data-hl="0" data-search="constrained domain adaptation for segmentation mathilde bateson, jose dolz, hoel kervadec, hervé lombaert, ismail ben ayed miccai 2019 domain adaptation segmentation">
+          <img class="thumb" src="images/DA_Constrained.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2019</span></p>
+            <h4 class="pub-title">Constrained Domain Adaptation for Segmentation</h4>
+            <p class="pub-authors">Mathilde Bateson, <span class="me">Jose Dolz</span>, Hoel Kervadec, Hervé Lombaert, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/1908.02996" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/CDAMICCAI2019/CDA" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p60" data-kind="conf" data-hl="1" data-search="boundary loss for highly unbalanced segmentation hoel kervadec, jihene bouchtiba, christian desrosiers, eric granger, jose dolz, ismail ben ayed midl 2019 segmentation">
+          <img class="thumb" src="images/surfaceloss.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MIDL 2019</span><span class="pill hl">Oral · Best Paper Runner-up</span></p>
+            <h4 class="pub-title">Boundary Loss for Highly Unbalanced Segmentation</h4>
+            <p class="pub-authors">Hoel Kervadec, Jihene Bouchtiba, Christian Desrosiers, Eric Granger, <span class="me">Jose Dolz</span>, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://openreview.net/forum?id=S1gTA5VggE" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/LIVIAETS/surface-loss" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p61" data-kind="journal" data-hl="0" data-search="constrained-cnn losses for weakly supervised segmentation hoel kervadec, jose dolz, meng tang, eric granger, yuri boykov, ismail ben ayed media 2019 weak &amp; semi supervision segmentation">
+          <img class="thumb" src="images/sizeloss.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">MedIA 2019</span></p>
+            <h4 class="pub-title">Constrained-CNN Losses for Weakly Supervised Segmentation</h4>
+            <p class="pub-authors">Hoel Kervadec, <span class="me">Jose Dolz</span>, Meng Tang, Eric Granger, Yuri Boykov, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://www.sciencedirect.com/science/article/abs/pii/S1361841518306145" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/LIVIAETS/SizeLoss_WSS" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+      </section>
+      <section class="year" data-year="2018">
+        <h3 class="year-h">2018</h3>
+        <article class="pub" id="p62" data-kind="journal" data-hl="0" data-search="hyperdensenet: a hyper-densely connected cnn for multi-modal image segmentation jose dolz, karthik gopinath, jing yuan, hervé lombaert, christian desrosiers, ismail ben ayed tmi 2018 segmentation">
+          <img class="thumb" src="images/hyperdensenet.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">TMI 2018</span></p>
+            <h4 class="pub-title">HyperDenseNet: A Hyper-Densely Connected CNN for Multi-Modal Image Segmentation</h4>
+            <p class="pub-authors"><span class="me">Jose Dolz</span>, Karthik Gopinath, Jing Yuan, Hervé Lombaert, Christian Desrosiers, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://ieeexplore.ieee.org/abstract/document/8515234" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/josedolz/HyperDenseNet" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p63" data-kind="conf" data-hl="1" data-search="size-constraint loss for weakly supervised cnn segmentation hoel kervadec, jose dolz, meng tang, eric granger, yuri boykov, ismail ben ayed midl 2018 weak &amp; semi supervision segmentation">
+          <img class="thumb" src="images/MIDL2018.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MIDL 2018</span><span class="pill hl">Oral</span></p>
+            <h4 class="pub-title">Size-Constraint Loss for Weakly Supervised CNN Segmentation</h4>
+            <p class="pub-authors">Hoel Kervadec, <span class="me">Jose Dolz</span>, Meng Tang, Eric Granger, Yuri Boykov, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://openreview.net/pdf?id=BkIBHb2sG" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/LIVIAETS/SizeLoss_WSS" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p64" data-kind="conf" data-hl="1" data-search="isointense infant brain segmentation with a hyper-dense connected convolutional neural network jose dolz, ismail ben ayed, jing yuan, christian desrosiers isbi 2018 segmentation">
+          <img class="thumb" src="images/HD-ISBI.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">ISBI 2018</span><span class="pill hl">Oral</span></p>
+            <h4 class="pub-title">Isointense Infant Brain Segmentation with a Hyper-Dense Connected Convolutional Neural Network</h4>
+            <p class="pub-authors"><span class="me">Jose Dolz</span>, Ismail Ben Ayed, Jing Yuan, Christian Desrosiers</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/1710.05956" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+      </section>
+      <section class="year" data-year="2017">
+        <h3 class="year-h">2017</h3>
+        <article class="pub" id="p65" data-kind="conf" data-hl="0" data-search="unbiased shape compactness for segmentation jose dolz, ismail ben ayed, christian desrosiers miccai 2017 segmentation">
+          <img class="thumb" src="images/Compactness.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">MICCAI 2017</span></p>
+            <h4 class="pub-title">Unbiased Shape Compactness for Segmentation</h4>
+            <p class="pub-authors"><span class="me">Jose Dolz</span>, Ismail Ben Ayed, Christian Desrosiers</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/1704.08908" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p66" data-kind="journal" data-hl="0" data-search="3d fully convolutional networks for subcortical segmentation in mri: a large-scale study jose dolz, christian desrosiers, ismail ben ayed neuroimage 2017 segmentation">
+          <img class="thumb" src="images/NeuroImage.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue journal">NeuroImage 2017</span></p>
+            <h4 class="pub-title">3D Fully Convolutional Networks for Subcortical Segmentation in MRI: A Large-Scale Study</h4>
+            <p class="pub-authors"><span class="me">Jose Dolz</span>, Christian Desrosiers, Ismail Ben Ayed</p>
+            <p class="pub-links"><a class="lnk" href="https://arxiv.org/pdf/1612.03925" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="lnk" href="https://github.com/josedolz/LiviaNET" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+        <article class="pub" id="p67" data-kind="conf" data-hl="0" data-search="dope: distributed optimization for pairwise energies jose dolz, ismail ben ayed, christian desrosiers cvpr 2017 segmentation">
+          <img class="thumb" src="images/DOPE.png" alt="" loading="lazy" decoding="async" width="200" height="98">
+          <div>
+            <p class="pub-meta"><span class="pill venue conf">CVPR 2017</span></p>
+            <h4 class="pub-title">DOPE: Distributed Optimization for Pairwise Energies</h4>
+            <p class="pub-authors"><span class="me">Jose Dolz</span>, Ismail Ben Ayed, Christian Desrosiers</p>
+            <p class="pub-links"><a class="lnk" href="https://openaccess.thecvf.com/content_cvpr_2017/papers/Dolz_DOPE_Distributed_Optimization_CVPR_2017_paper.pdf" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+      </section>
+      </div>
+      <p class="empty" id="empty" hidden>No papers match your search.</p>
+    </section>
 
+    <section id="news" class="block">
+      <h2>News</h2>
+      <ol class="timeline">
+        <li><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Sep 2026</time> <span class="pill tag paper">Paper</span></p><p>One paper accepted at <strong>NeurIPS 2026</strong>.</p></div></li>
+        <li><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>May 2026</time> <span class="pill tag paper">Paper</span></p><p>One paper accepted at <strong>ECCV 2026</strong>.</p></div></li>
+        <li><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>May 2026</time> <span class="pill tag paper">Paper</span></p><p>Two papers accepted at <strong>MICCAI 2026</strong>.</p></div></li>
+        <li><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Jan 2026</time> <span class="pill tag paper">Paper</span></p><p>Two papers accepted at <strong>CVPR 2026</strong>.</p></div></li>
+        <li><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Jan 2026</time> <span class="pill tag paper">Paper</span></p><p>One paper accepted at <strong>ICLR 2026</strong>.</p></div></li>
+        <li><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Jun 2025</time> <span class="pill tag paper">Paper</span></p><p>One paper accepted at <strong>ICCV 2025</strong>.</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>May 2025</time> <span class="pill tag paper">Paper</span></p><p>Four papers accepted at <strong>MICCAI 2025</strong>.</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Mar 2025</time> <span class="pill tag paper">Paper</span></p><p>Two papers accepted at <strong>CVPR 2025</strong>.</p></div></li>
+        <li class="more-news" hidden><span class="dot service"></span><div class="ncard"><p class="nmeta"><time>Mar 2025</time> <span class="pill tag service">Service</span></p><p>Serving as Area Chair at NeurIPS 2025.</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Feb 2025</time> <span class="pill tag paper">Paper</span></p><p>Three papers accepted at <strong>IPMI 2025</strong>.</p></div></li>
+        <li class="more-news" hidden><span class="dot service"></span><div class="ncard"><p class="nmeta"><time>Jan 2025</time> <span class="pill tag service">Service</span></p><p>Serving as Area Chair at MICCAI 2025.</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Sep 2024</time> <span class="pill tag paper">Paper</span></p><p>Two papers accepted at <strong>WACV 2025</strong>.</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Mar 2024</time> <span class="pill tag paper">Paper</span></p><p>Two papers early-accepted at <strong>MICCAI 2024</strong>.</p></div></li>
+        <li class="more-news" hidden><span class="dot service"></span><div class="ncard"><p class="nmeta"><time>Mar 2024</time> <span class="pill tag service">Service</span></p><p>Serving as Area Chair at NeurIPS 2024 and ECCV 2024.</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Mar 2024</time> <span class="pill tag paper">Paper</span></p><p>Two papers accepted at <a href="https://cvpr.thecvf.com/Conferences/2024/AcceptedPapers" target="_blank" rel="noopener"><strong>CVPR 2024</strong></a>.</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Nov 2023</time> <span class="pill tag paper">Paper</span></p><p>Two papers accepted at <strong>MedIA</strong>: <em>Do We Really Need Dice? The Hidden Region-Size Biases of Segmentation Losses</em> [<a href="https://www.sciencedirect.com/science/article/pii/S136184152300275X" target="_blank" rel="noopener">paper</a>] and <em>Anatomically-Aware Uncertainty for Semi-Supervised Image Segmentation</em> [<a href="https://www.sciencedirect.com/science/article/pii/S1361841523002712" target="_blank" rel="noopener">paper</a>].</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Jul 2023</time> <span class="pill tag paper">Paper</span></p><p>One paper accepted at <a href="https://iccv2023.thecvf.com" target="_blank" rel="noopener"><strong>ICCV 2023</strong></a>.</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Jun 2023</time> <span class="pill tag paper">Paper</span></p><p>Two papers accepted at <a href="https://conferences.miccai.org/2023/en/" target="_blank" rel="noopener"><strong>MICCAI 2023</strong></a>.</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Mar 2023</time> <span class="pill tag paper">Paper</span></p><p>Two papers accepted at <a href="https://cvpr2023.thecvf.com" target="_blank" rel="noopener"><strong>CVPR 2023</strong></a>.</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Feb 2023</time> <span class="pill tag paper">Paper</span></p><p>Two papers accepted at <a href="https://www.ipmi2023.org/en/" target="_blank" rel="noopener"><strong>IPMI 2023</strong></a>, both as orals.</p></div></li>
+        <li class="more-news" hidden><span class="dot service"></span><div class="ncard"><p class="nmeta"><time>Jan 2023</time> <span class="pill tag service">Service</span></p><p>Serving as Area Chair at MICCAI 2023.</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Jan 2023</time> <span class="pill tag paper">Paper</span></p><p>One paper accepted at <strong>MedIA</strong>: <em>Mixed-supervised segmentation: Confidence maximization helps knowledge distillation</em> [<a href="https://arxiv.org/pdf/2109.10902" target="_blank" rel="noopener">paper</a>] [<a href="https://github.com/by-liu/MSL-student-becomes-master" target="_blank" rel="noopener">code</a>].</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Oct 2022</time> <span class="pill tag paper">Paper</span></p><p>One paper accepted at <strong>MedIA</strong>: <em>Constrained unsupervised anomaly segmentation</em> [<a href="https://arxiv.org/pdf/2203.01671.pdf" target="_blank" rel="noopener">paper</a>] [<a href="https://github.com/jusiro/constrained_anomaly_segmentation/" target="_blank" rel="noopener">code</a>].</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Jun 2022</time> <span class="pill tag paper">Paper</span></p><p>One paper accepted at <strong>MICCAI 2022</strong>: <em>Leveraging Labeling Representations in Uncertainty-based Semi-supervised Segmentation</em> [<a href="https://arxiv.org/pdf/2203.05682.pdf" target="_blank" rel="noopener">paper</a>].</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Mar 2022</time> <span class="pill tag paper">Paper</span></p><p>One paper accepted at <strong>CVPR 2022</strong>: <em>The Devil is in the Margin: Margin-based Label Smoothing for Network Calibration</em> [<a href="https://arxiv.org/pdf/2111.15430.pdf" target="_blank" rel="noopener">paper</a>] [<a href="https://github.com/by-liu/MbLS" target="_blank" rel="noopener">code</a>].</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Jan 2022</time> <span class="pill tag paper">Paper</span></p><p>One paper accepted at <strong>MedIA</strong>: <em>Weakly supervised segmentation with cross-modality equivariant constraints</em> [<a href="https://arxiv.org/pdf/2104.02488.pdf" target="_blank" rel="noopener">paper</a>] [<a href="https://github.com/gaurav104/WSS-CMER" target="_blank" rel="noopener">code</a>].</p></div></li>
+        <li class="more-news" hidden><span class="dot service"></span><div class="ncard"><p class="nmeta"><time>Jan 2022</time> <span class="pill tag service">Service</span></p><p>Serving as Area Chair at MICCAI 2022.</p></div></li>
+        <li class="more-news" hidden><span class="dot service"></span><div class="ncard"><p class="nmeta"><time>Jan 2022</time> <span class="pill tag service">Service</span></p><p>Joining the MIDL technical committee for the next three years (2022–2024).</p></div></li>
+        <li class="more-news" hidden><span class="dot paper"></span><div class="ncard"><p class="nmeta"><time>Jun 2021</time> <span class="pill tag paper">Paper</span></p><p>One paper accepted at <strong>MICCAI 2021</strong>: <em>Orthogonal Ensemble Networks for Biomedical Image Segmentation</em> [<a href="https://arxiv.org/pdf/2105.10827.pdf" target="_blank" rel="noopener">paper</a>] [<a href="https://github.com/agosl/Orthogonal_Ensemble_Networks" target="_blank" rel="noopener">code</a>].</p></div></li>
+        <li class="more-news" hidden><span class="dot service"></span><div class="ncard"><p class="nmeta"><time>Feb 2021</time> <span class="pill tag service">Service</span></p><p>Serving as Area Chair at MICCAI 2021.</p></div></li>
+      </ol>
+      <button type="button" class="btn ghost small" id="morenews">Show more news <span aria-hidden="true">⌄</span></button>
+    </section>
 
-     <tr>
-        <td><img src="./images/ViLU.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>ViLU: Learning Vision-Language Uncertainties for Failure Prediction.</strong></p1><br />
-            Marc Lafon⋆, Yannis Karmim⋆, Julio Silva-Rodríguez, Paul Couairon, Clement Rambour, Raphael Fournier-Sniehotta, Ismail Ben Ayed, <strong>Jose Dolz</strong>, Nicolas Thome<br />
-            <em>ICCV 2025.</em>
-            <p><a href="https://arxiv.org/pdf/2507.07620?">[PDF]</a>
-            <a href="https://github.com/ykrmm/ViLU">[CODE]</a></p>
-        </td>
-    </tr>
+    <section id="awards" class="block">
+      <h2>Awards</h2>
+      <div class="grid2">
+        <div class="tile"><span class="eyebrow">Best Paper Award</span><p><em>Towards foundation models and few-shot parameter-efficient fine-tuning for volumetric organ segmentation</em>. 1st International Workshop on Foundation Models for General Medical AI.</p></div>
+        <div class="tile"><span class="eyebrow"><a href="https://2021.midl.io/awards.html" target="_blank" rel="noopener">Best Paper Award · MIDL 2021</a></span><p><em>Beyond pixel-wise supervision: semantic segmentation with higher-order shape descriptors</em>.</p></div>
+        <div class="tile"><span class="eyebrow"><a href="https://2019.midl.io/awards.html" target="_blank" rel="noopener">Best Paper Runner-up · MIDL 2019</a></span><p><em>Boundary loss for highly unbalanced segmentation</em>.</p></div>
+        <div class="tile"><span class="eyebrow">Outstanding Reviewer</span><p>
+          <a href="https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee" target="_blank" rel="noopener">CVPR 2025</a> ·
+          <a href="https://iccv2023.thecvf.com/outstanding.reviewers-118.php" target="_blank" rel="noopener">ICCV 2023</a> ·
+          <a href="https://neurips.cc/Conferences/2022/ProgramCommittee" target="_blank" rel="noopener">NeurIPS 2022</a> ·
+          <a href="https://cvpr2022.thecvf.com/outstanding-reviewers" target="_blank" rel="noopener">CVPR 2022</a> ·
+          <a href="https://cvpr2021.thecvf.com/node/184" target="_blank" rel="noopener">CVPR 2021</a> ·
+          <a href="https://eccv2020.eu/outstanding-reviewers/" target="_blank" rel="noopener">ECCV 2020</a> ·
+          MICCAI 2020</p></div>
+      </div>
+    </section>
 
+    <section id="service" class="block">
+      <h2>Academic service</h2>
+      <div class="grid2">
+        <div class="tile">
+          <span class="eyebrow">Area Chair</span>
+          <ul class="plain">
+            <li>CVPR 2027</li>
+            <li>ICLR 2027</li>
+            <li>NeurIPS 2024–2026</li>
+            <li>AAAI 2026–2027</li>
+            <li>ECCV 2024</li>
+            <li>MICCAI 2021–2023, 2025–2026</li>
+            <li>MIDL 2022–2024</li>
+            <li>ICPR 2022</li>
+          </ul>
+        </div>
+        <div class="tile">
+          <span class="eyebrow">Reviewer</span>
+          <ul class="plain">
+            <li>MedIA (2019–), IEEE TMI (2018–), IJCV (2019–)</li>
+            <li>CVPR (2019–), ICCV (’19, ’21, ’23, ’25), ECCV (’20, ’22)</li>
+            <li>NeurIPS (2021–2023), ICLR (’18, ’19), AAAI (’22)</li>
+            <li>MICCAI (2018–2020, ’24), IPMI (’23, ’25)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-    <tr>
-        <td><img src="./images/SCA-T.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Trustworthy Few-Shot Transfer of Medical VLMs through Split Conformal Prediction.</strong></p1><br />
-            Julio Silva-Rodríguez, Ismail Ben Ayed, <strong>Jose Dolz</strong> <br />
-            <em>MICCAI 2025.</em>
-            <p><a href="https://arxiv.org/pdf/2506.17503">[PDF]</a>
-            <a href="https://github.com/jusiro/SCA-T">[CODE]</a></p>
-        </td>
-    </tr>
+    <section id="students" class="block">
+      <h2>Students</h2>
+      <div class="grid2">
+        <div class="tile">
+          <span class="eyebrow">Current</span>
+          <ul class="people">
+            <li><strong>Omprakash Chakraborty</strong> · Postdoc, 2025–<br><span class="muted">Efficient and robust adaptation of vision-language models</span></li>
+            <li><strong>Kunal Mahatha</strong> · Ph.D., 2024–<br><span class="muted">Open-vocabulary segmentation</span></li>
+            <li><strong>Shambhavi Misra</strong> · Ph.D., 2022–<br><span class="muted">Realistic evaluation of continual test-time adaptation</span></li>
+            <li><strong>Sina Hajimiri</strong> · Ph.D., 2022–<br><span class="muted">Generalized few-shot segmentation</span></li>
+          </ul>
+        </div>
+        <div class="tile">
+          <span class="eyebrow">Alumni (postdoc &amp; Ph.D.)</span>
+          <ul class="people">
+            <li><strong>Bingyuan Liu</strong> · Postdoc, 2020–2023 <span class="muted">→ R&amp;D, Amazon</span></li>
+            <li><strong>Julio José Silva-Rodríguez</strong> · Postdoc <span class="muted">→ Postdoc, ETH Zürich</span></li>
+            <li><strong>Balamurali Murugesan</strong> · Ph.D., 2022–2025 <span class="muted">→ R&amp;D, Amazon</span></li>
+            <li><strong>Farzad Beizaee</strong> · Ph.D., 2021–2025 <span class="muted">→ R&amp;D, Ideogram</span></li>
+            <li><strong>Sukesh Adiga Vasudeva</strong> · Ph.D., 2019–2024</li>
+            <li><strong>Bach Ngoc Kim</strong> · Ph.D., 2019–2023</li>
+            <li><strong>Hoel Kervadec</strong> · Ph.D., 2017–2021 <span class="muted">→ Assistant Professor, University of Amsterdam</span></li>
+          </ul>
+        </div>
+      </div>
+      <details class="more">
+        <summary>M.Sc. alumni and interns</summary>
+        <div class="grid2">
+          <ul class="people">
+            <li>Julien Nicolas (2021–2023) <span class="muted">→ Ph.D., McGill University</span></li>
+            <li>Soumitri Chattopadhyay, MITACS Globalink (2022) <span class="muted">→ Ph.D., UNC Chapel Hill</span></li>
+            <li>Julie Galliere (2021) <span class="muted">→ Engineer, Amadeus–Thales</span></li>
+            <li>Gaurav Patel, remote internship (2020–2021) <span class="muted">→ Ph.D., Purdue University</span></li>
+            <li>Bruce Cyusa Mukama (2019–2021)</li>
+            <li>Jauffray Bruneton (2019–2020) <span class="muted">→ MBA, California State University, Long Beach</span></li>
+            <li>Tiphaine Diot (2019–2020)</li>
+          </ul>
+          <ul class="people">
+            <li>Ashish Sinha, remote internship (2019) <span class="muted">→ Simon Fraser University</span></li>
+            <li>Aarush Gupta, remote internship (2018) <span class="muted">→ Rephrase.ai</span></li>
+            <li>Dakshit Agrawal, remote internship (2018) <span class="muted">→ Carnegie Mellon University</span></li>
+            <li>Arnab Mondal, MITACS Globalink (2018) <span class="muted">→ Ph.D., McGill University</span></li>
+            <li>Jihene Bouchtiba (2017–2019)</li>
+            <li>Firas Bendhaou (2017–2019)</li>
+            <li>Interns: Martin Van Waerebeke, Alexandre Gautier (2021–2022); Julio José Silva-Rodríguez, Agostina Larrazabal (2021)</li>
+          </ul>
+        </div>
+      </details>
+    </section>
 
-    <tr>
-        <td><img src="./images/REFLECT.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>REFLECT: Rectified Flows for Efficient Brain Anomaly Correction Transport.</strong></p1><br />
-            Farzad Beizaee, Sina Hajimiri, Ismail Ben Ayed, Gregory Lodygensky, Christian Desrosiers, <strong>Jose Dolz</strong> <br />
-            <em>MICCAI 2025.</em>
-            <p><a href="https://arxiv.org/pdf/2508.02889">[PDF]</a>
-            <a href="https://github.com/farzad-bz/REFLECT">[CODE]</a></p>
-        </td>
-    </tr>
+    <section id="teaching" class="block">
+      <h2>Teaching</h2>
+      <div class="tile">
+        <ul class="teach">
+          <li><span>MTI881</span> Deep Learning for Computer Vision <span class="muted">· Fall 2021, Fall 2022, Winter 2023</span></li>
+          <li><span>LOG635</span> Intelligent Systems and Algorithms <span class="muted">· Winter 2020, 2021, 2022</span></li>
+          <li><span>GTI771</span> Advanced Machine Learning <span class="muted">· Fall 2020</span></li>
+          <li><span>GTI770</span> Machine Learning <span class="muted">· Fall 2019</span></li>
+        </ul>
+      </div>
+    </section>
 
-     <tr>
-        <td><img src="./images/ARENA.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Regularized Low-Rank Adaptation for Few-Shot Organ Segmentation .</strong></p1><br />
-            Ghassen Baklouti, Julio Silva-Rodríguez, <strong>Jose Dolz,</strong> Houda Bahig, Ismail Ben Ayed<br />
-            <em>MICCAI 2025. </em>
-            <p><a href="https://arxiv.org/pdf/2507.15793">[PDF]</a>
-            <a href="https://github.com/ghassenbaklouti/ARENA">[CODE]</a></p>
-        </td>
-    </tr>
-
-    <tr>
-        <td><img src="./images/SS-Text.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Few-Shot, Now for Real: Medical VLMs Adaptation without Balanced Sets or Validation
-    .</strong></p1><br />
-            Julio Silva-Rodríguez, Fereshteh Shakeri, Houda Bahig, <strong>Jose Dolz</strong>, Ismail Ben Ayed<br />
-            <em>MICCAI 2025. <strong style="color:red">Early Accept.</em>
-            <p><a href="https://arxiv.org/pdf/2506.17500">[PDF]</a>
-            <a href="https://github.com/jusiro/SS-Text">[CODE]</a></p>
-        </td>
-    </tr>
-
-    <tr>
-        <td><img src="./images/Conf-OT.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Conformal Prediction for Zero-Shot Models.</strong></p1><br />
-            Julio Silva-Rodríguez, Ismail Ben Ayed, <strong>Jose Dolz</strong><br />
-            <em>CVPR 2025.</em>
-            <p><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Silva-Rodriguez_Conformal_Prediction_for_Zero-Shot_Models_CVPR_2025_paper.pdf">[PDF]</a>
-            <a href="https://jusiro.github.io/projects/confot">[CODE]</a></p>
-
-        </td>
-    </tr>
-
-    <tr>
-        <td><img src="./images/DeCo-Diff.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Correcting Deviations from Normality: A Reformulated Diffusion Model for Multi-Class Unsupervised Anomaly Detection.</strong></p1><br />
-            Farzad Beizaee Murugesan, Gregory A. Lodygensky, Christian Desrosiers, <strong>Jose Dolz</strong><br />
-            <em>CVPR 2025.</em>
-            <p><a href="https://arxiv.org/pdf/2503.19357">[PDF]</a>  
-            <a href="https://github.com/farzad-bz/DeCo-Diff">[CODE]</a></p>
-        </td>
-    </tr>
-
-    <tr>
-        <td><img src="./images/SCP.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Full Conformal Adaptation of Medical Vision-Language Models.</strong></p1><br />
-            Julio Silva-Rodríguez, Leo Fillioux, Paul-Henry Cournède, Maria Vakalopoulou, Stergios Christodoulidis, Ismail Ben Ayed, <strong>Jose Dolz</strong><br />
-            <em>IPMI 2025, <strong style="color:red">Oral Presentation.</em>
-        </td>
-    </tr>
-    
-    <tr>
-        <td><img src="./images/DLILP.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>A Reality Check of Vision-Language Pre-training in Radiology: Have We Progressed Using Text?</strong></p1><br />
-            Julio Silva-Rodríguez, <strong>Jose Dolz,</strong> Ismail Ben Ayed <br />
-            <em>IPMI 2025.</em>
-        </td>
-    </tr>
-
-    <tr>
-        <td><img src="./images/MAD-AD.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>MAD-AD: Masked Diffusion for Unsupervised Brain Anomaly Detection.</strong></p1><br />
-            Farzad Beizaee Murugesan, Gregory A. Lodygensky, Christian Desrosiers, <strong>Jose Dolz</strong><br />
-            <em>IPMI 2025.</em>
-            <p><a href="https://arxiv.org/pdf/2502.16943">[PDF]</a>  
-            <a href="https://github.com/farzad-bz/MAD-AD">[CODE]</a></p>
-        </td>
-    </tr>
-    
-     <tr>
-        <td><img src="./images/NACL-MedIA.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Neighbor-aware calibration of segmentation networks with penalty-based constraints.</strong></p1><br />
-            Balamurali Murugesan, Sukesh Adiga Vasudeva, Bingyuan Liu, Hervé Lombaert, Ismail Ben Ayed, <strong>Jose Dolz</strong><br />
-            <em>MedIA 2025.</em>
-            <p><a href="https://www.sciencedirect.com/science/article/pii/S1361841525000490">[PDF]</a>  
-            <a href="https://github.com/Bala93/MarginLoss">[CODE]</a></p>
-        </td>
-    </tr>
-    <tr>
-        <td><img src="./images/H-Flows.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Harmonizing Flows: Leveraging normalizing flows for unsupervised and source-free MRI harmonization.</strong></p1><br />
-            Farzad Beizaee, Gregory A Lodygensky, Chris L Adamson, Deanne K Thompso, Jeanie LY Cheon, Alicia J Spittl Anderso, J Peter, Christian Desrosiers, <strong>Jose Dolz</strong><br />
-            <em>MedIA 2025.</em>
-            <p><a href="https://www.sciencedirect.com/science/article/pii/S1361841525000313">[PDF]</a>  
-            <a href="https://github.com/farzad-bz/Harmonizing-Flows">[CODE]</a></p>
-        </td>
-    </tr>
-    
-     <tr>
-        <td><img src="./images/FLAIR.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>A foundation language-image model of the retina (FLAIR): Encoding expert knowledge in text supervision.</strong></p1><br />
-            Julio Silva-Rodriguez, Hadi Chakor, Riadh Kobbi, <strong>Jose Dolz</strong>, Ismail Ben Ayed<br />
-            <em>MedIA 2025.</em>
-            <p><a href="https://www.sciencedirect.com/science/article/pii/S1361841524002822">[PDF]</a>  
-            <a href="https://github.com/jusiro/FLAIR">[CODE]</a></p>
-        </td>
-    </tr>
-    
-
-    <!-- 2024 -->
-    <tr><td colspan="2"><h3>2024</h3></td></tr>
-
-    <tr>
-        <td><img src="./images/SaLS.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Robust Calibration of Large Vision-Language Adapters.</strong></p1><br />
-            Balamurali Murugesan, Julio Silva-Rodriguez, Ismail Ben Ayed, <strong>Jose Dolz</strong><br />
-            <em>ECCV 2024.</em>
-            <p><a href="https://arxiv.org/pdf/2407.13588">[PDF]</a>  
-            <a href="https://github.com/Bala93/CLIPCalib">[CODE]</a></p>
-        </td>
-    </tr>
-
-    <tr>
-        <td><img src="./images/CRAC.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Class and Region-Adaptive Constraints for Network Calibration.</strong></p1><br />
-            Balamurali Murugesan, Julio Silva-Rodriguez, Ismail Ben Ayed, <strong>Jose Dolz</strong><br />
-            <em>MICCAI 2024, <strong style="color:red">Early Accept.</strong></em>
-            <p><a href="https://arxiv.org/pdf/2409.03868">[PDF]</a>  
-            <a href="https://github.com/Bala93/CRac/">[CODE]</a></p>
-        </td>
-    </tr>
-    <tr>
-        <td><img src="./images/Med-VLM.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Few-shot Adaptation of Medical Vision-Language Models.</strong></p1><br />
-            Fereshteh Shakeri, Yunshi Huang, Julio Silva-Rodríguez, Houda Bahig, An Tang, <strong>Jose Dolz,</strong> Ismail Ben Ayed<br />
-            <em>MICCAI 2024, <strong style="color:red">Early Accept.</strong></em>
-            <p><a href="https://arxiv.org/pdf/2403.12364.pdf">[PDF]</a>  
-            <a href="https://github.com/FereshteShakeri/few-shot-MedVLMs">[CODE]</a></p>
-        </td>
-    </tr>
-    <tr>
-        <td><img src="./images/CLAP.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>A Closer Look at the Few-Shot Adaptation of Large Vision-Language Models.</strong></p1><br />
-            Julio Silva-Rodriguez, Sina Hajimiri, Ismail Ben Ayed, <strong>Jose Dolz</strong><br />
-            <em>CVPR 2024.</em>
-            <p><a href="https://arxiv.org/pdf/2312.12730.pdf">[PDF]</a>  
-            <a href="https://github.com/jusiro/CLAP">[CODE]</a></p>
-        </td>
-    </tr>
-
-    <tr>
-        <td><img src="./images/LPPlusPLus.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>LP++: A Surprisingly Strong Linear Probe for Few-Shot CLIP.</strong></p1><br />
-            Yunshi Huang, Fereshteh Shakeri, <strong>Jose Dolz</strong>, Malik Boudiaf, Houda Bahig, Ismail Ben Ayed<br />
-            <em>CVPR 2024.</em>
-            <p><a href="https://arxiv.org/pdf/2404.02285.pdf">[PDF]</a>  
-            <a href="https://github.com/FereshteShakeri/FewShot-CLIP-Strong-Baseline">[CODE]</a></p>
-        </td>
-    </tr>
-
-    <tr>
-        <td><img src="./images/Dice-Region.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Do We Really Need Dice? The Hidden Region-Size Biases of Segmentation Losses.</strong></p1><br />
-            Bingyuan Liu, <strong>Jose Dolz</strong>, Adrian Galdran, Riadh Kobbi, Ismail Ben Ayed<br />
-            <em>MedIA 2024.</em>
-            <p><a href="https://arxiv.org/pdf/2104.08717.pdf">[PDF]</a>  
-            <a href="https://github.com/by-liu/SegLossBias">[CODE]</a></p>
-        </td>
-    </tr>
-
-    <tr>
-        <td><img src="./images/Anat.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-        <td>
-            <p1 class="media-heading"><strong>Anatomically-aware Uncertainty for Semi-supervised Image Segmentation.</strong></p1><br />
-            Sukesh V Adiga, <strong>Jose Dolz</strong>, Hervé Lombaert<br />
-            <em>MedIA 2024.</em>
-            <p><a href="https://arxiv.org/abs/2310.16099.pdf">[PDF]</a>  
-            <a href="https://github.com/adigasu/Anatomically-aware_Uncertainty_for_Semi-supervised_Segmentation">[CODE]</a></p>
-        </td>
-    </tr>
-<!-- 2023 -->
-    <tr><td colspan="2"><h3>2023</h3></td></tr>
-	<tr>
-		<td width="210">
-		<img src="./images/PIM.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888">
-		</td>
-		<td> <strong>Parametric Information Maximization for Generalized Category Discovery. </strong><br>
-			Florent Chiaroni,<strong>Jose Dolz</strong>, Ziko Imtiaz Masud, Amar Mitiche, Ismail Ben Ayed <br>
-			<em>ICCV 2023.
-		<p>[<a href="https://arxiv.org/pdf/2212.00334.pdf" target="_blank">PDF</a>] </p>
-		</td>
-	</tr>
-	
-	<tr>
-		<td width="210">
-		<img src="./images/Trust.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888">
-		</td>
-		<td> <strong>Trust your neighbours: Penalty-based constraints for model calibration. </strong><br>
-			Balamurali Murugesan, Sukesh Adiga V, Bingyuan Liu, Hervé Lombaert, Ismail Ben Ayed, <strong>Jose Dolz</strong> <br>
-			<em>MICCAI 2023.
-		<p>[<a href="https://arxiv.org/pdf/2303.06268.pdf" target="_blank">PDF</a>] [<a href="https://github.com/Bala93/MarginLoss" target="_blank">CODE</a>] </p>
-		</td>
-	</tr>
-	<tr>
-		<td width="210">
-		<img src="./images/MEEP.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888">
-		</td>
-		<td> Maximum Entropy on Erroneous Predictions (MEEP): Improving model calibration for medical image segmentation. <br>
-			Agostina Larrazabal, Cesar Martinez,<strong>Jose Dolz*</strong>, Enzo Ferrante* <br>
-			<em>MICCAI 2023.
-		<p>[<a href="https://arxiv.org/pdf/2112.12218" target="_blank">PDF</a>] </p>
-		</td>
-	</tr>
-
-	<tr>
-		<td width="210">
-		<img src="./images/DIAM.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888">
-		</td>
-		<td> <strong>A Strong Baseline for Generalized Few-Shot Semantic Segmentation.</strong> <br>
-			Sina Hajimiri, Malik Boudiaf, Ismail Ben Ayed, <strong>Jose Dolz</strong> <br>
-			<em>CVPR 2023.
-		<p>[<a href="https://arxiv.org/pdf/2211.14126.pdf" target="_blank">PDF</a>][<a href="https://github.com/sinahmr/DIaM" target="_blank">CODE</a>] </p>
-		</td>
-	</tr>
-
-	<tr>
-		<td><img src="./images/CALS.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-		<td>
-<p1 class="media-heading">
-  <strong>Class Adaptive Network Calibration.</strong><br />
-  Bingyuan Liu, Jerome Rony, Adrian Galdran, <strong>Jose Dolz</strong>, Ismail Ben Ayed <br />
-  <em>CVPR 2023.
-	<p><a href="https://arxiv.org/pdf/2211.15088.pdf">[PDF]</a>  
-  <a href="https://github.com/by-liu/CALS">[CODE]</a></p>
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/IPMI-NF.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Harmonizing Flows: Unsupervised MR harmonization based on normalizing flows.</strong><br />
-Farzad Beizaee, Christian Desrosiers, Gregory A Lodygensky, <strong>Jose Dolz</strong> <br />
-<em>IPMI 2023, <strong style="color:red">Oral Presentation.
-<p><a href="https://arxiv.org/pdf/2301.11551.pdf">[PDF]</a>  
-<a href="https://github.com/farzad-bz/Harmonizing-Flows">[CODE]</a></p>
-</td>
-</tr>
-
-
-<tr>
-	<td><img src="./images/IPMI-MixUP.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Mixup-Privacy: A simple yet effective approach for privacy-preserving segmentation.</strong><br />
-Bach Ngoc Kim, <strong>Jose Dolz,</strong> Pierre-Marc Jodoin, Christian Desrosiers <br />
-<em>IPMI 2023, <strong style="color:red">Oral Presentation.
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/MedIA-MbLS.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Calibrating Segmentation Networks with Margin-based Label Smoothing.</strong><br />
-Balamurali Murugesan, Bingyuan Liu, Adrian Galdran, Ismail Ben Ayed, <strong>Jose Dolz</strong> <br />
-<em> MedIA 2023. </em>
-<p><a href="https://arxiv.org/pdf/2209.09641.pdf">[PDF]</a>  
-<a href="https://github.com/Bala93/MarginLoss">[CODE]</a></p>
-</td>
-</tr>
-
-
-<tr>
-	<td><img src="./images/GeoLS.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>GeoLS: Geodesic Label Smoothing for Image Segmentation.</strong><br />
-Sukesh V Adiga, <strong>Jose Dolz</strong>, Herve Lombaert <br />
-<em>MIDL 2023, <strong style="color:red">Oral Presentation.
-<p><a href="https://openreview.net/pdf?id=mTIP1bkmR0q">[PDF]</a>  
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/mixedMedIA.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<div class="media">
-<div class="media-body">
-<p1 class="media-heading">
-<strong>Segmentation with mixed supervision: Confidence maximization helps knowledge distillation.</strong><br />
-Bingyuan Liu, Christian Desrosiers, Ismail Ben Ayed, <strong>Jose Dolz</strong> <br />
-<em> MedIA 2023. </em>
-<p><a href="https://www.sciencedirect.com/science/article/abs/pii/S1361841522002985">[PDF]</a>  
-<a href="https://github.com/by-liu/ConfKD">[CODE]</a>
+  </main>
 </div>
-</div>
-</td>
-</tr>
-<!-- 2022 -->
-    <tr><td colspan="2"><h3>2022</h3></td></tr>
-<tr>
-	<td><img src="./images/unsupMedIA.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<div class="media">
-<div class="media-body">
-<p1 class="media-heading">
-<strong>Constrained unsupervised anomaly segmentation.</strong><i></i><br />
-Julio Silva-Rodriguez, Valery Naranjo, <strong>Jose Dolz</strong> <br />
-<em> MedIA 2022.</em>
-<p><a href="https://www.sciencedirect.com/science/article/pii/S1361841522001736">[PDF]</a>  
-<a href="https://github.com/jusiro/constrained_anomaly_segmentation/">[CODE]</a>
-</div>
-</div>
-</td>
-</tr>
 
-<tr>
-	<td><img src="./images/SourceFreeMedIA.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<div class="media">
-<div class="media-body">
-<p1 class="media-heading">
-<strong>Source-Free Domain Adaptation for Image Segmentation</strong><i></i><br />
-Mathilde Bateson, Hoel Kervadec, <strong>Jose Dolz</strong>, Hervé Lombaert, Ismail Ben Ayed <br />
-<em> MedIA 2022.</em>
-<p><a href="https://www.sciencedirect.com/science/article/pii/S1361841522002456">[PDF]</a>  
-<a href="https://github.com/mathilde-b/SFDA">[CODE]</a></p>
-</td>
-</tr>
-
-
-<tr>
-	<td><img src="./images/MICCAI-Shape.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Leveraging Labeling Representations in Uncertainty-based Semi-supervised Segmentation</strong><i> </i><br />
-Sukesh V Adiga, <strong>Jose Dolz</strong>, Hervé Lombaert<br />
-<em>MICCAI 2022.</em>
-<p><a href="https://arxiv.org/pdf/2203.05682.pdf">[PDF]</a> </p>    
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/ConsLS.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>The Devil is in the Margin: Margin-based Label Smoothing for Network Calibration</strong><i> </i><br />
-Bingyuan Liu, Ismail Ben Ayed, Adrian Galdran, <strong>Jose Dolz</strong><br />
-<em>CVPR 2022.</em>
-<p><a href="https://arxiv.org/pdf/2111.15430.pdf">[PDF]</a>
-<a href="https://github.com/by-liu/MbLS">[CODE]</a></p>
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/WeaklyConsCAM.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Weakly supervised segmentation with cross-modality equivariant constraints</strong><i> </i><br />
-Gaurav Patel, <strong>Jose Dolz</strong><br />
-<em>MedIA 2022.</em>
-<p><a href="https://arxiv.org/pdf/2104.02488.pdf">[PDF]</a>
-<a href="https://github.com/gaurav104/WSS-CMER">[CODE]</a></p>
-</td>
-</tr>
-<!-- 2021 -->
-    <tr><td colspan="2"><h3>2021</h3></td></tr>
-<tr>
-	<td><img src="./images/RePRI.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Few-Shot Segmentation Without Meta-Learning: A Good Transductive Inference Is All You Need?</strong><i> </i><br />
-Malik Boudiaf, Hoel Kervadec, Ziko Imtiaz Masud, Pablo Piantanida, Ismail Ben Ayed, <strong>Jose Dolz</strong><br />
-<em>CVPR 2021.</em>
-<p>
-<a href="https://arxiv.org/pdf/2012.06166.pdf">[PDF]</a>
-<a href="https://github.com/mboudiaf/RePRI-for-Few-Shot-Segmentation">[CODE]</a></p>
-
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/ConstrainedUns.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Looking at the whole picture: constrained unsupervised anomaly segmentation</strong><i> </i><br />
-Julio Silva Rodriguez, Valery Naranjo, <strong>Jose Dolz,</strong> <br />
-<em>BMVC 2021.</em>
-<p>
-<a href="https://arxiv.org/pdf/2109.00482.pdf">[PDF]</a>
-<a href="https://github.com/cvblab/anomaly_localization_vae_gcams">[CODE]</a>
-</p>
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/PrivacyBMVC.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong> Privacy Preserving for Medical Image Analysis via Non-Linear Deformation Proxy</strong><i> </i><br />
-Bach Ngoc Kim, <strong>Jose Dolz,</strong>, Christian Desrosiers, Pierre-Marc Jodoin <br />
-<em>BMVC 2021.</em>
-<p>
-<a href="https://arxiv.org/pdf/2109.00482.pdf">[PDF]</a>
-</p>
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/TeachMe.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Teach me to segment with mixed supervision: Confident students become masters.</strong><i> </i><br />
-<strong>Jose Dolz,</strong>Christian Desrosiers, Ismail Ben Ayed<br />
-<em>IPMI 2021.</em>
-<p>
-<a href="https://arxiv.org/pdf/2012.08051.pdf">[PDF]</a>
-<a href="https://github.com/josedolz/MSL-student-becomes-master">[CODE]</a>
-</p>
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/orthogonal.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Orthogonal Ensemble Networks for Biomedical Image Segmentation.</strong><i> </i><br />
-Agostina Larrazabal, Cesar Martin, <strong>Jose Dolz</strong>, Enzo Ferrante<br />
-<em>MICCAI 2021, <strong style="color:red">Oral Presentation.</em></em>
-<p>
-<a href="https://arxiv.org/pdf/2105.10827.pdf">[PDF]</a></p>
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/minmax_Entropy.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Deep Interpretable Classification and Weakly-Supervised Segmentation of Histology Images via Max-Min Uncertainty.</strong><i> </i><br />
-Soufiane Belharbi, Jerome Rony, <strong>Jose Dolz</strong>, Ismail Ben Ayed, Luke McCaffrey, Eric Granger<br />
-<em>TMI 2021.</em>
-<p>
-<a href="https://arxiv.org/pdf/2011.07221.pdf">[PDF]</a>
-<a href="https://github.com/sbelharbi/deep-wsl-histo-min-max-uncertainty">[CODE]</a>
-</p>
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/contrained_uda.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Constrained Domain Adaptation for Image Segmentation.</strong><i> </i><br />
-Mathilde Bateson, <strong>Jose Dolz,</strong>, Hoel Kervadec, Herve Lombaert, Ismail Ben Ayed<br />
-<em>TMI 2021.</em>
-<p>
-<a href="https://arxiv.org/pdf/1908.02996.pdf">[PDF]</a>
-<a href="https://github.com/mathilde-b/CDA">[CODE]</a>
-</p>
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/PrivacyNet.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Privacy-Net: An Adversarial Approach for Identity-Obfuscated Segmentation of Medical Images.</strong><i> </i><br />
-Bach Ngoc Kim, <strong>Jose Dolz,</strong> Pierre-Marc Jodoin, Christian Desrosiers<br />
-<em>TMI 2021.</em>
-<p>
-<a href="https://ieeexplore.ieee.org/abstract/document/9376890">[PDF]</a>
-</p>
-</td>
-</tr>
-
-
-<tr>
-	<td><img src="./images/beyond.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Beyond pixel-wise supervision: semantic segmentation with higher-order shape descriptors.</strong><i> </strong></i><br />
-Hoel Kervadec, Houda Bahig, Laurent Letourneau-Guillon, <strong>Jose Dolz,</strong> Ismail Ben Ayed<br />
-<em>MIDL 2021, <strong style="color:red">Oral Presentation (Best Paper Award).</em>
-	<p>
-<a href="https://2021.midl.io/proceedings/kervadec21.pdf">[PDF]</a>
-<a href="https://github.com/hkervadec/shape_descriptors">[CODE]</a><br /></p1>
-</p>
-</td>
-</tr>
-
-
-<tr>
-	<td><img src="./images/fewshot_texture.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>On the Texture Bias for Few-Shot CNN Segmentation.</strong><i></i><br />
-Reza Azad, Abdur Fayjie, Claude Kauffman, Ismail Ben Ayed, Marco Pedersoli, <strong>Jose Dolz</strong><br />
-<em> WACV 2021.</em>
-<p>
-<a href="https://arxiv.org/pdf/2003.04052.pdf">[PDF]</a>
-<a href="https://github.com/rezazad68/fewshot-segmentation">[CODE]</a>
-</p>
-</td>
-</tr>
-<!-- 2020 -->
-    <tr><td colspan="2"><h3>2020</h3></td></tr>
-<tr>
-	<td><img src="./images/TIM.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Information Maximization for Few-Shot Learning.</strong><i> </i><br />
-Malik Boudiaf, Ziko Imtiaz Masud, Jérôme Rony, <strong>Jose Dolz,</strong> Pablo Piantanida, Ismail Ben Ayed<br />
-<em>NeurIPS 2020.</em>
-<p>
-<a href="https://proceedings.neurips.cc/paper/2020/file/196f5641aa9dc87067da4ff90fd81e7b-Paper.pdf">[PDF]</a>
-<a href="https://github.com/mboudiaf/TIM">[CODE]</a>
-</p>
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/laplacianshot.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Laplacian Regularized Few-Shot Learning.</strong><i> </i><br />
-Imtiaz Ziko, <strong>Jose Dolz,</strong> Erig Granger, Ismail Ben Ayed<br />
-<em>ICML 2020.</em>
-<p>
-<a href="https://arxiv.org/abs/2006.15486">[PDF]</a>
-<a href="https://github.com/imtiazziko/LaplacianShot">[CODE]</a></p>
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/sourcefree.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Source-Relaxed Domain Adaptation for Image Segmentation.</strong><i> </i><br />
-Mathilde Bateson, Hoel Kervadec, <strong>Jose Dolz,</strong> Hervé Lombaert, Ismail Ben Ayed<br />
-<em>MICCAI 2020.</em>
-<p>
-<a href="https://arxiv.org/pdf/2005.03697.pdf">[PDF]</a>
-<a href="https://github.com/SRDAMICCAI/SRDA">[CODE]</a>
-</p>
-</td>
-</tr>
-
-
-<tr>
-	<td><img src="./images/Cost-MICCAI.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Cost-Sensitive Regularization for Diabetic Retinopathy Grading from Eye Fundus Images
-.</strong><i> </i><br />
-Adrian Galdran, <strong>Jose Dolz,</strong>, Hadi Chakor, Hervé Lombaert, Ismail Ben Ayed<br />
-<em>MICCAI 2020.</em>
-<p>
-<a href="https://arxiv.org/abs/2010.00291">[PDF]</a>
-<a href="https://github.com/agaldran/cost_sensitive_loss_classification">[CODE]</a>
-</p>
-</td>
-</tr>
-
-
-
-<tr>
-	<td><img src="./images/BBoxConstraints.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-
-<p1 class="media-heading">
-<strong>Bounding boxes for weakly supervised segmentation: Global constraints get close to full supervision.</strong><i> </i><br />
-Hoel Kervadec, <strong>Jose Dolz,</strong> Shanshan Wang, Eric Granger, Ismail Ben Ayed<br />
-<em>MIDL 2020.</em>
-<p>
-<a href="https://arxiv.org/pdf/2004.06816.pdf">[PDF]</a>
-<a href="https://github.com/LIVIAETS/boxes_tightness_prior">[CODE]</a></p>
-
-</td>
-</tr>
-<!-- 2019 -->
-    <tr><td colspan="2"><h3>2019</h3></td></tr>
-<tr>
-	<td><img src="./images/JBHI_Image_Jose.jpg" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-
-<p1 class="media-heading">
-<strong>Multi-scale self-guided attention for medical image segmentation.</strong><i> </i><br />
-Ashish Sinha, <strong>Jose Dolz</strong><br />
-<em>IEEE JBHI 2019.</em>
-<p>
-<a href="https://arxiv.org/pdf/1906.02849.pdf">[PDF]</a>
-<a href="https://github.com/sinAshish/Multi-Scale-Attention">[CODE]</a></p>
-
-</div>
-</td>
-</tr>
-
-
-<tr>
-	<td><img src="./images/Curriculum.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Curriculum semi-supervised segmentation.</strong><i></i><br />
-Hoel Kervadec, <strong>Jose Dolz,</strong> Eric Granger, Ismail Ben Ayed<br />
-<em> MICCAI 2019.</em>
-<p>
-<a href="https://arxiv.org/pdf/1904.05236.pdf">[PDF]</a>
-<a href="https://github.com/LIVIAETS/surface-loss">[CODE]</a>
-</p>
-</td>
-</tr>
-
-
-
-
-<tr>
-	<td><img src="./images/DA_Constrained.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-
-<p1 class="media-heading">
-<strong>Constrained domain adaptation for segmentation.</strong><i> </i><br />
-Mathilde Bateson, <strong>Jose Dolz</strong>, Hoel Kervadec, Herve Lombaert, Ismail Ben Ayed<br />
-<em>MICCAI 2019.</em>
-<p>
-<a href="https://arxiv.org/pdf/1908.02996.pdf">[PDF]</a>
-<a href="https://github.com/CDAMICCAI2019/CDA">[CODE]</a>
-</p>
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/surfaceloss.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Boundary loss for highly unbalanced segmentation.</strong><i> </strong></i><br />
-Hoel Kervadec, Jihene Bouchtiba, Christian Desrosiers, Eric Granger, <strong>Jose Dolz,</strong> Ismail Ben Ayed<br />
-<em>MIDL 2019, <strong style="color:red">Oral Presentation (Best Paper Runner-up).</em>
-	<p>
-<a href="https://openreview.net/forum?id=S1gTA5VggE">[PDF]</a>
-<a href="https://github.com/LIVIAETS/surface-loss">[CODE]</a><br /></p1>
-</p>
-</td>
-</tr>
-
-
-<tr>
-	<td><img src="./images/sizeloss.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Constrained-CNN losses for weakly supervised segmentation.</strong><i> </i><br />
-Hoel Kervadec, <strong>Jose Dolz,</strong> Meng Tang, Eric Granger, Yuri Boykov, Ismail Ben Ayed<br />
-<em>MedIA 2019.</em>
-<p>
-<a href="https://www.sciencedirect.com/science/article/abs/pii/S1361841518306145">[PDF]</a>
-<a href="https://github.com/LIVIAETS/SizeLoss_WSS">[CODE]</a>
-</p>
-</td>
-</tr>
-<!-- 2018 -->
-    <tr><td colspan="2"><h3>2018</h3></td></tr>
-<tr>
-	<td><img src="./images/hyperdensenet.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>HyperDenseNet: a hyper-densely connected CNN for multi-modal semantic segmentation.</strong><i> </i><br />
-<strong>Jose Dolz,</strong> Karthik Gopinath, Jing Yuan, Herve Lombaert, Christian Desrosiers, Ismail Ben Ayed<br />
-<em>TMI 2018.</em>
-<p>
-<a href="https://ieeexplore.ieee.org/abstract/document/8515234">[PDF]</a>
-<a href="https://github.com/josedolz/HyperDenseNet">[CODE]</a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/MIDL2018.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Size-constraint loss for weakly supervised CNN segmentation.</strong><i></strong></i><br />
-Hoel Kervadec, <strong>Jose Dolz,</strong> Meng Tang, Eric Granger, Yuri Boykov, Ismail Ben Ayed<br />
-<em> MIDL 2018, <strong style="color:red">Oral Presentation.</em>
-	<p>
-<a href="https://openreview.net/pdf?id=BkIBHb2sG">[PDF]</a>
-<a href="https://github.com/LIVIAETS/SizeLoss_WSS">[CODE]</a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-	<td><img src="./images/HD-ISBI.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Isointense Infant Brain Segmentation with a Hyper-dense Connected Convolutional Neural Network.</strong><i></strong></i><br />
-<strong>Jose Dolz,</strong> Ismail Ben Ayed, Jing Yuan, Christian Desrosiers<br />
-<em> ISBI 2018, <strong style="color:red">Oral Presentation.</em>
-	<p>
-<a href="https://arxiv.org/pdf/1710.05956.pdf">[PDF]</a>
-</p>
-
-</td>
-</tr>
-<!-- 2017 -->
-    <tr><td colspan="2"><h3>2017</h3></td></tr>
-<tr>
-	<td><img src="./images/Compactness.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>Unbiased Shape Compactness for Segmentation.</strong><i></strong></i><br />
-<strong>Jose Dolz,</strong> Ismail Ben Ayed, Christian Desrosiers<br />
-<em> MICCAI 2017.</em>
-	<p>
-<a href="https://arxiv.org/pdf/1704.08908.pdf">[PDF]</a>
-</p>
-
-</td>
-</tr>
-
-
-
-<tr>
-	<td><img src="./images/NeuroImage.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>3D fully convolutional networks for subcortical segmentation in MRI: A large-scale study. </strong><i></strong></i><br />
-<strong>Jose Dolz,</strong> Christian Desrosiers, Ismail Ben Ayed <br />
-<em> NeuroImage 2017. </em>
-	<p>
-<a href="https://arxiv.org/pdf/1612.03925.pdf">[PDF]</a>
-<a href="https://github.com/josedolz/LiviaNET">[CODE]</a>
-</p>
-
-</td>
-</tr>
-
-
-
-<tr>
-	<td><img src="./images/DOPE.png" width="200px" height="98px" style="box-shadow: 4px 4px 8px #888"></td>
-	<td>
-<p1 class="media-heading">
-<strong>DOPE: Distributed Optimization for Pairwise Energies.</strong><i></strong></i><br />
-<strong>Jose Dolz,</strong> Ismail Ben Ayed, Christian Desrosiers<br />
-<em> CVPR 2017. </em>
-	<p>
-<a href="https://openaccess.thecvf.com/content_cvpr_2017/papers/Dolz_DOPE_Distributed_Optimization_CVPR_2017_paper.pdf">[PDF]</a>
-</p>
-
-</td>
-</tr>
-
-</tbody>
-</table>
-
-
-
-
-	<tr>&nbsp</tr>
-	<tr>&nbsp</tr>
-	<tr>&nbsp</tr>
-
-	
-	<tr>&nbsp</tr>
-    <tr>&nbsp</tr>
-    <tr>&nbsp</tr>
-
-</tbody></table>
-<!-- * indicates equal contribution; † indicates corresponding authorship. -->
-
-
-<h2>Selected Awards</h2>
-<table style="border-spacing:2px">	
-	<tbody>
-	<li><a href="https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee" target="_blank">Outstanding Reviewer, CVPR 2025</a></li>
-	<li>Best Paper Award: <em>Towards foundation models and few-shot parameter-efficient fine-tuning for volumetric organ segmentation</em>. 1st International Workshop on Foundation Models for General Medical AI</a></li>
-	<li><a href="https://iccv2023.thecvf.com/outstanding.reviewers-118.php" target="_blank">Outstanding Reviewer, ICCV 2023</a></li>
-	<li><a href="https://neurips.cc/Conferences/2022/ProgramCommittee" target="_blank">Outstanding Reviewer, NeurIPS 2022</a></li>
-	<li><a href="https://cvpr2022.thecvf.com/outstanding-reviewers" target="_blank">Outstanding Reviewer, CVPR 2022</a></li>
-	<li><a href="https://cvpr2021.thecvf.com/node/184" target="_blank">Outstanding Reviewer, CVPR 2021</a></li>
-	<li><a href="https://2021.midl.io/awards.html" target="_blank">Best Paper Award - Winner: <em>Beyond pixel-wise supervision: semantic segmentation with higher-order shape descriptors.</em> MIDL 2021.</a></li>
-	<li><a href="https://eccv2020.eu/outstanding-reviewers/" target="_blank">Outstanding Reviewer, ECCV 2020</a></li>
-	<li>Outstanding Reviewer, MICCAI 2020</li>
-	<li><a href="https://2019.midl.io/awards.html" target="_blank"> Best Paper Runner-up: Boundary loss for highly unbalanced segmentation. MIDL 2019.</a></li>
-
-	</tbody>
-</table>
-
-<h2>Academic Services</h2>
-<li>Area-Chair, ECCV: 2024</li>
-<li>Area-Chair, NeurIPS: 2024-2025-2026</li>
-<li>Area-Chair, MICCAI: 2021-2023,2025-2026</li>
-<li>Area-Chair, AAAI: 2026</li>
-<li>Area-Chair, MIDL: 2022-2024</li>
-<li>Area-Chair, ICPR: 2022</li>
-<li>Reviewer (journals):</li>
-- Medical Image Analysis (MedIA'19-Present)<br>
-- IEEE Transactions on Medical Imaging (TMI'18-Present)<br>
-- International Journal of Computer Vision (IJCV'19-Present)
-<li>Reviewer (conferences):</li>
--Medical Image Computing and Computer Assisted Intervention (MICCAI'18-20,'24)<br>
--Computer Vision and Pattern Recognition (CVPR'19-Present)<br>
--International Conference on Computer Vision (ICCV'19,'21,'23,'25)<br>
--European Conference on Computer Vision (ECCV'20,'22)<br>
--Conference on Neural Information Processing Systems (NeurIPS'21-23')<br>
--AAAI Conference on Artificial Intelligence (AAAI'22)<br>
--Information Processing in Medical Imaging (IPMI'23,'25)<br>
--International Conference on Learning Representations (ICLR'18,'19)<br>
-<p style="margin-top:3px"></p>		
-
-<h2>Students (Current)</h2>
-
-<ul>
-	<h3>Post-Doc</h3>
-	<li><p1>Omprakash Chakraborty. <strong>Efficient and robust adaptation of Visual Language models</strong> (2025-)</p1></li>
-	<h3>PhD</h3>
-    <li><p1>Kunal Mahatha. <strong>Open-set vocabulary segmentation. </strong> (2024-)</p1></li>
-	<li><p1>Shambhavi Misra. <strong>Realistic evaluation of Continual Test-Time adaptation </strong>(2022-)</p1></li>
-	<li><p1>Sina Hajimiri. <strong>Generalized few-shot segmentation</strong> (2022-)</p1></li>
-
-	<h3>MSc</h3>
-
-	<h3>Interns</h3>
-
-	</ul>
-
-<h2>Students (Former)</h2>
-<ul>
-	<h3>Post-Doc</h3>
-	<li><p1>Bingyuan Liu (2020-2023). <strong>R&D Amazon.</strong></p1></li>
-    <li><p1>Julio Jose Silva Rodriguez. <strong>Post-Doc ETH </strong> (under Prof. Ender Konukoglu)</p1></li>
-	<h3>PhD</h3>
-    <li><p1>Balamurali Murugesan (2022-2025) <strong>R&D Amazon AWD</strong></p1></li>
-	<li><p1>Farzad Beizaee (2021-2025) <strong>R&D Ideogram.</strong></p1></li>
-
-	<li><p1>Sukesh Adiga (2019-2024) <strong>Geometry of Medical Imaging Data in very Large Datasets </strong></p1></li>
-	<li><p1>Bach Kim (2019-2023)</p1></li>
-	<li><p1>Hoel Kervadek (2017-2021). <strong> Assistant Professor, Amsterdam University.</strong></p1></li>
-	
-	<h3>MSc</h3>
-	<li><p1>Soumitri Chattopadhyay, MSc (MITACS Globalink) (2022). <strong>PhD student at UNC Chapel Hill. </strong></p1></li>
-	<li><p1>Gaurav Patel, MSc (Remote Internship) (2020-2021). <strong>PhD student at Purdue University.</strong></p1></li>
-	<li><p1>Julien Nicolas (2021-2023).<strong> PhD student at McGill University.</strong></p1></li>
-	<li><p1>Bruce Cyusa Mukama (2019-2021).</p1></li>
-	<li><p1>Julie Galliere (2021). <strong>Eng. in Amadeus-Thales.</strong></p1></li>
-	<li><p1>Jauffray Bruneton MSc (2019-2020). <strong>MBA student at California State University, Long Beach.</strong></p1></li>
-	<li><p1>Tiphaine Diot, MSc (2019-2020).</p1></li>
-	<li><p1>Ashish Sinha, MSc (Remote Internship) (2019). <strong>Graduate Student in Computing Science. Simon Fraser University.</strong></p1></li>
-	<li><p1>Aarush Gupta, MSc (Remote Internship) (2018). <strong>Research engineer at Rephrase.ai </strong></p1></li>
-	<li><p1>Dakshit Agrawal, MSc (Remote Internship) (2018). <strong>MSc Student at Carnegie Mellon University</strong></p1></li>
-	<li><p1>Arnab Mondal, MSc (MITACS Globalink) (2018). <strong>PhD Student at McGill University.</strong></p1></li>
-	<li><p1>Jihene Bouchtiba, MSc (2017-2019).</p1></li>
-	<li><p1>Firas Bendhaou, MSc (2017-2019).</p1></li>
-	<h3>Interns</h3>
-	<li><p1>Julio Jose Silva Rodriguez (2021).</p1></li>
-	<li><p1>Agostina Larrazabal (2021)</p1></li>
-	<li><p1>Martin Van Waerebeke (2021-2022).</p1></li>
-	<li><p1>Alexandre Gautier (2021-2022).</p1></li>
-	
-	
-</ul>
-
-<h2>Teaching</h2>
-<table id="tbTeaching" border="0" width="100%">
-	<tbody>
-		<tr>
-			<td> 2023</td><td>Winter</td><td>MTI881:Deep Learning for Computer Vision</td>
-		</tr>
-		<tr>
-			<td> 2022</td><td>Fall</td><td>MTI881:Deep Learning for Computer Vision</td>
-		</tr>
-		<tr>
-			<td> 2022</td><td>Winter</td><td>LOG635:Intelligent Systems and Algorithms</td>
-		</tr>
-		<tr>
-			<td> 2021</td><td>Fall</td><td>MTI881:Deep Learning for Computer Vision</td>
-		</tr>
-		<tr>
-			<td> 2021</td><td>Winter</td><td>LOG635:Intelligent Systems and Algorithms</td>
-		</tr>
-		<tr>
-			<td> 2020</td><td>Fall</td><td>GTI771:Advanced Machine learning</td>
-		</tr>
-		<tr>
-			<td> 2020</td><td>Winter</td><td>LOG635:Intelligent Systems and Algorithms</td>
-		</tr>
-		<tr>
-			<td> 2019</td><td>Fall</td><td>GTI770:Machine Learning</td>
-		</tr>
-		
-	</tbody>
-</table>
-
-
-
-<div id="footer">
-	<div id="footer-text"></div>
-</div>
-	<p><center>
-			<script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=tt&d=6v-o_Zs6no69cvVbd9cqxrtk-tJ6xX1kpv0bpi46mUk'></script>     
-	<br>
-        &copy; Jose Dolz | Last updated: March 2023
-      </center></p>
-
-</div>
-</body></html>
+<!-- ================= FOOTER ================= -->
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-links">
+      <a class="btn ghost-dark" href="https://liviamtl.ca/" target="_blank" rel="noopener">Visit the lab <span aria-hidden="true">↗</span></a>
+      <a href="mailto:jose.dolz@etsmtl.ca">Email</a>
+      <a href="https://scholar.google.com/citations?user=yHQIFFMAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="https://github.com/josedolz" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://twitter.com/josedolz_ets" target="_blank" rel="noopener">Follow on X</a>
+      <a href="https://orcid.org/0000-0002-2436-7750" target="_blank" rel="noopener">ORCID</a>
+    </div>
+    <div class="map">
+      <script type="text/javascript" id="clustrmaps" src="//cdn.clustrmaps.com/map_v2.js?cl=ffffff&amp;w=260&amp;t=tt&amp;d=6v-o_Zs6no69cvVbd9cqxrtk-tJ6xX1kpv0bpi46mUk"></script>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Jose Dolz · Last updated December 2026</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script id="graph-data" type="application/json">{"topics": ["Vision-language models", "Calibration & uncertainty", "Few-shot & test-time", "Weak & semi supervision", "Domain adaptation", "Anomaly detection", "Privacy", "Segmentation"], "papers": [{"id": 0, "t": "Class Adaptive Conformal Training", "v": "NeurIPS 2026", "y": 2026, "k": ["Calibration & uncertainty"], "u": "https://neurips.cc/virtual/2026/loc/atlanta/poster/152303", "hl": false}, {"id": 1, "t": "Quantile-Adaptive Temperature Scaling for Confidence Calibration", "v": "ECCV 2026", "y": 2026, "k": ["Calibration & uncertainty"], "u": "https://arxiv.org/pdf/2606.21749", "hl": false}, {"id": 2, "t": "SoC: Semantic Orthogonal Calibration for Test-Time Prompt Tuning", "v": "CVPR 2026", "y": 2026, "k": ["Vision-language models", "Calibration & uncertainty", "Few-shot & test-time"], "u": "https://arxiv.org/pdf/2601.08617", "hl": false}, {"id": 3, "t": "ORION: ORthonormal Text Encoding for Universal VLM AdaptatION", "v": "CVPR 2026", "y": 2026, "k": ["Vision-language models"], "u": "https://arxiv.org/pdf/2602.19530", "hl": false}, {"id": 4, "t": "Information Maximization for Long-Tailed Semi-Supervised Domain Generalization", "v": "MICCAI 2026", "y": 2026, "k": ["Few-shot & test-time", "Weak & semi supervision", "Domain adaptation"], "u": "https://arxiv.org/pdf/2603.08434", "hl": false}, {"id": 5, "t": "Locality-Attending Vision Transformer", "v": "ICLR 2026", "y": 2026, "k": ["Segmentation"], "u": "https://openreview.net/forum?id=KvEjv5klWi", "hl": false}, {"id": 6, "t": "BayesAdapter: Enhanced Uncertainty Estimation in CLIP Few-Shot Adaptation", "v": "IJCV 2026", "y": 2026, "k": ["Vision-language models", "Calibration & uncertainty", "Few-shot & test-time"], "u": "https://link.springer.com/article/10.1007/s11263-025-02630-0", "hl": false}, {"id": 7, "t": "ViLU: Learning Vision-Language Uncertainties for Failure Prediction", "v": "ICCV 2025", "y": 2025, "k": ["Vision-language models", "Calibration & uncertainty"], "u": "https://arxiv.org/pdf/2507.07620", "hl": false}, {"id": 8, "t": "Trustworthy Few-Shot Transfer of Medical VLMs through Split Conformal Prediction", "v": "MICCAI 2025", "y": 2025, "k": ["Vision-language models", "Calibration & uncertainty", "Few-shot & test-time"], "u": "https://arxiv.org/pdf/2506.17503", "hl": false}, {"id": 9, "t": "REFLECT: Rectified Flows for Efficient Brain Anomaly Correction Transport", "v": "MICCAI 2025", "y": 2025, "k": ["Anomaly detection"], "u": "https://arxiv.org/pdf/2508.02889", "hl": false}, {"id": 10, "t": "Regularized Low-Rank Adaptation for Few-Shot Organ Segmentation", "v": "MICCAI 2025", "y": 2025, "k": ["Few-shot & test-time", "Segmentation"], "u": "https://arxiv.org/pdf/2507.15793", "hl": false}, {"id": 11, "t": "Few-Shot, Now for Real: Medical VLMs Adaptation without Balanced Sets or Validation", "v": "MICCAI 2025", "y": 2025, "k": ["Vision-language models", "Few-shot & test-time"], "u": "https://arxiv.org/pdf/2506.17500", "hl": true}, {"id": 12, "t": "Conformal Prediction for Zero-Shot Models", "v": "CVPR 2025", "y": 2025, "k": ["Calibration & uncertainty"], "u": "https://openaccess.thecvf.com/content/CVPR2025/papers/Silva-Rodriguez_Conformal_Prediction_for_Zero-Shot_Models_CVPR_2025_paper.pdf", "hl": false}, {"id": 13, "t": "Correcting Deviations from Normality: A Reformulated Diffusion Model for Multi-Class Unsupervised Anomaly Detection", "v": "CVPR 2025", "y": 2025, "k": ["Anomaly detection"], "u": "https://arxiv.org/pdf/2503.19357", "hl": false}, {"id": 14, "t": "Full Conformal Adaptation of Medical Vision-Language Models", "v": "IPMI 2025", "y": 2025, "k": ["Vision-language models", "Calibration & uncertainty"], "u": "https://arxiv.org/pdf/2506.06076", "hl": true}, {"id": 15, "t": "A Reality Check of Vision-Language Pre-training in Radiology: Have We Progressed Using Text?", "v": "IPMI 2025", "y": 2025, "k": ["Vision-language models"], "u": "https://arxiv.org/pdf/2504.05227", "hl": false}, {"id": 16, "t": "MAD-AD: Masked Diffusion for Unsupervised Brain Anomaly Detection", "v": "IPMI 2025", "y": 2025, "k": ["Anomaly detection"], "u": "https://arxiv.org/pdf/2502.16943", "hl": false}, {"id": 17, "t": "Neighbor-Aware Calibration of Segmentation Networks with Penalty-Based Constraints", "v": "MedIA 2025", "y": 2025, "k": ["Calibration & uncertainty", "Segmentation"], "u": "https://www.sciencedirect.com/science/article/pii/S1361841525000490", "hl": false}, {"id": 18, "t": "Harmonizing Flows: Leveraging Normalizing Flows for Unsupervised and Source-Free MRI Harmonization", "v": "MedIA 2025", "y": 2025, "k": ["Domain adaptation"], "u": "https://www.sciencedirect.com/science/article/pii/S1361841525000313", "hl": false}, {"id": 19, "t": "A Foundation Language-Image Model of the Retina (FLAIR): Encoding Expert Knowledge in Text Supervision", "v": "MedIA 2025", "y": 2025, "k": ["Vision-language models"], "u": "https://www.sciencedirect.com/science/article/pii/S1361841524002822", "hl": false}, {"id": 20, "t": "Robust Calibration of Large Vision-Language Adapters", "v": "ECCV 2024", "y": 2024, "k": ["Vision-language models", "Calibration & uncertainty"], "u": "https://arxiv.org/pdf/2407.13588", "hl": false}, {"id": 21, "t": "Class and Region-Adaptive Constraints for Network Calibration", "v": "MICCAI 2024", "y": 2024, "k": ["Calibration & uncertainty"], "u": "https://arxiv.org/pdf/2409.03868", "hl": true}, {"id": 22, "t": "Few-shot Adaptation of Medical Vision-Language Models", "v": "MICCAI 2024", "y": 2024, "k": ["Vision-language models", "Few-shot & test-time"], "u": "https://arxiv.org/pdf/2403.12364", "hl": true}, {"id": 23, "t": "A Closer Look at the Few-Shot Adaptation of Large Vision-Language Models", "v": "CVPR 2024", "y": 2024, "k": ["Vision-language models", "Few-shot & test-time"], "u": "https://arxiv.org/pdf/2312.12730", "hl": false}, {"id": 24, "t": "LP++: A Surprisingly Strong Linear Probe for Few-Shot CLIP", "v": "CVPR 2024", "y": 2024, "k": ["Vision-language models", "Few-shot & test-time"], "u": "https://arxiv.org/pdf/2404.02285", "hl": false}, {"id": 25, "t": "Do We Really Need Dice? The Hidden Region-Size Biases of Segmentation Losses", "v": "MedIA 2024", "y": 2024, "k": ["Segmentation"], "u": "https://arxiv.org/pdf/2104.08717", "hl": false}, {"id": 26, "t": "Anatomically-Aware Uncertainty for Semi-Supervised Image Segmentation", "v": "MedIA 2024", "y": 2024, "k": ["Calibration & uncertainty", "Weak & semi supervision", "Segmentation"], "u": "https://arxiv.org/pdf/2310.16099", "hl": false}, {"id": 27, "t": "Parametric Information Maximization for Generalized Category Discovery", "v": "ICCV 2023", "y": 2023, "k": ["Few-shot & test-time"], "u": "https://arxiv.org/pdf/2212.00334", "hl": false}, {"id": 28, "t": "Trust Your Neighbours: Penalty-Based Constraints for Model Calibration", "v": "MICCAI 2023", "y": 2023, "k": ["Calibration & uncertainty"], "u": "https://arxiv.org/pdf/2303.06268", "hl": false}, {"id": 29, "t": "Maximum Entropy on Erroneous Predictions (MEEP): Improving Model Calibration for Medical Image Segmentation", "v": "MICCAI 2023", "y": 2023, "k": ["Calibration & uncertainty", "Segmentation"], "u": "https://arxiv.org/pdf/2112.12218", "hl": false}, {"id": 30, "t": "A Strong Baseline for Generalized Few-Shot Semantic Segmentation", "v": "CVPR 2023", "y": 2023, "k": ["Few-shot & test-time", "Segmentation"], "u": "https://arxiv.org/pdf/2211.14126", "hl": false}, {"id": 31, "t": "Class Adaptive Network Calibration", "v": "CVPR 2023", "y": 2023, "k": ["Calibration & uncertainty"], "u": "https://arxiv.org/pdf/2211.15088", "hl": false}, {"id": 32, "t": "Harmonizing Flows: Unsupervised MR Harmonization Based on Normalizing Flows", "v": "IPMI 2023", "y": 2023, "k": ["Domain adaptation"], "u": "https://arxiv.org/pdf/2301.11551", "hl": true}, {"id": 33, "t": "Mixup-Privacy: A Simple yet Effective Approach for Privacy-Preserving Segmentation", "v": "IPMI 2023", "y": 2023, "k": ["Privacy", "Segmentation"], "u": "https://arxiv.org/pdf/2305.13756", "hl": true}, {"id": 34, "t": "Calibrating Segmentation Networks with Margin-Based Label Smoothing", "v": "MedIA 2023", "y": 2023, "k": ["Calibration & uncertainty", "Segmentation"], "u": "https://arxiv.org/pdf/2209.09641", "hl": false}, {"id": 35, "t": "GeoLS: Geodesic Label Smoothing for Image Segmentation", "v": "MIDL 2023", "y": 2023, "k": ["Segmentation"], "u": "https://openreview.net/pdf?id=mTIP1bkmR0q", "hl": true}, {"id": 36, "t": "Segmentation with Mixed Supervision: Confidence Maximization Helps Knowledge Distillation", "v": "MedIA 2023", "y": 2023, "k": ["Weak & semi supervision", "Segmentation"], "u": "https://www.sciencedirect.com/science/article/abs/pii/S1361841522002985", "hl": false}, {"id": 37, "t": "Constrained Unsupervised Anomaly Segmentation", "v": "MedIA 2022", "y": 2022, "k": ["Anomaly detection", "Segmentation"], "u": "https://www.sciencedirect.com/science/article/pii/S1361841522001736", "hl": false}, {"id": 38, "t": "Source-Free Domain Adaptation for Image Segmentation", "v": "MedIA 2022", "y": 2022, "k": ["Domain adaptation", "Segmentation"], "u": "https://www.sciencedirect.com/science/article/pii/S1361841522002456", "hl": false}, {"id": 39, "t": "Leveraging Labeling Representations in Uncertainty-Based Semi-Supervised Segmentation", "v": "MICCAI 2022", "y": 2022, "k": ["Calibration & uncertainty", "Weak & semi supervision", "Segmentation"], "u": "https://arxiv.org/pdf/2203.05682", "hl": false}, {"id": 40, "t": "The Devil is in the Margin: Margin-Based Label Smoothing for Network Calibration", "v": "CVPR 2022", "y": 2022, "k": ["Calibration & uncertainty"], "u": "https://arxiv.org/pdf/2111.15430", "hl": false}, {"id": 41, "t": "Weakly Supervised Segmentation with Cross-Modality Equivariant Constraints", "v": "MedIA 2022", "y": 2022, "k": ["Weak & semi supervision", "Segmentation"], "u": "https://arxiv.org/pdf/2104.02488", "hl": false}, {"id": 42, "t": "Few-Shot Segmentation Without Meta-Learning: A Good Transductive Inference Is All You Need?", "v": "CVPR 2021", "y": 2021, "k": ["Few-shot & test-time", "Segmentation"], "u": "https://arxiv.org/pdf/2012.06166", "hl": false}, {"id": 43, "t": "Looking at the Whole Picture: Constrained Unsupervised Anomaly Segmentation", "v": "BMVC 2021", "y": 2021, "k": ["Anomaly detection", "Segmentation"], "u": "https://arxiv.org/pdf/2109.00482", "hl": false}, {"id": 44, "t": "Privacy Preserving for Medical Image Analysis via Non-Linear Deformation Proxy", "v": "BMVC 2021", "y": 2021, "k": ["Privacy"], "u": "https://arxiv.org/pdf/2011.12835", "hl": false}, {"id": 45, "t": "Teach Me to Segment with Mixed Supervision: Confident Students Become Masters", "v": "IPMI 2021", "y": 2021, "k": ["Weak & semi supervision"], "u": "https://arxiv.org/pdf/2012.08051", "hl": false}, {"id": 46, "t": "Orthogonal Ensemble Networks for Biomedical Image Segmentation", "v": "MICCAI 2021", "y": 2021, "k": ["Segmentation"], "u": "https://arxiv.org/pdf/2105.10827", "hl": true}, {"id": 47, "t": "Deep Interpretable Classification and Weakly-Supervised Segmentation of Histology Images via Max-Min Uncertainty", "v": "TMI 2021", "y": 2021, "k": ["Calibration & uncertainty", "Weak & semi supervision", "Segmentation"], "u": "https://arxiv.org/pdf/2011.07221", "hl": false}, {"id": 48, "t": "Constrained Domain Adaptation for Image Segmentation", "v": "TMI 2021", "y": 2021, "k": ["Domain adaptation", "Segmentation"], "u": "https://arxiv.org/pdf/1908.02996", "hl": false}, {"id": 49, "t": "Privacy-Net: An Adversarial Approach for Identity-Obfuscated Segmentation of Medical Images", "v": "TMI 2021", "y": 2021, "k": ["Privacy", "Segmentation"], "u": "https://ieeexplore.ieee.org/abstract/document/9376890", "hl": false}, {"id": 50, "t": "Beyond Pixel-Wise Supervision: Semantic Segmentation with Higher-Order Shape Descriptors", "v": "MIDL 2021", "y": 2021, "k": ["Weak & semi supervision", "Segmentation"], "u": "https://2021.midl.io/proceedings/kervadec21.pdf", "hl": true}, {"id": 51, "t": "On the Texture Bias for Few-Shot CNN Segmentation", "v": "WACV 2021", "y": 2021, "k": ["Few-shot & test-time", "Segmentation"], "u": "https://arxiv.org/pdf/2003.04052", "hl": false}, {"id": 52, "t": "Information Maximization for Few-Shot Learning", "v": "NeurIPS 2020", "y": 2020, "k": ["Few-shot & test-time"], "u": "https://proceedings.neurips.cc/paper/2020/file/196f5641aa9dc87067da4ff90fd81e7b-Paper.pdf", "hl": false}, {"id": 53, "t": "Laplacian Regularized Few-Shot Learning", "v": "ICML 2020", "y": 2020, "k": ["Few-shot & test-time"], "u": "https://arxiv.org/abs/2006.15486", "hl": false}, {"id": 54, "t": "Source-Relaxed Domain Adaptation for Image Segmentation", "v": "MICCAI 2020", "y": 2020, "k": ["Domain adaptation", "Segmentation"], "u": "https://arxiv.org/pdf/2005.03697", "hl": false}, {"id": 55, "t": "Cost-Sensitive Regularization for Diabetic Retinopathy Grading from Eye Fundus Images", "v": "MICCAI 2020", "y": 2020, "k": ["Segmentation"], "u": "https://arxiv.org/abs/2010.00291", "hl": false}, {"id": 56, "t": "Bounding Boxes for Weakly Supervised Segmentation: Global Constraints Get Close to Full Supervision", "v": "MIDL 2020", "y": 2020, "k": ["Weak & semi supervision", "Segmentation"], "u": "https://arxiv.org/pdf/2004.06816", "hl": false}, {"id": 57, "t": "Multi-Scale Self-Guided Attention for Medical Image Segmentation", "v": "IEEE JBHI 2019", "y": 2019, "k": ["Segmentation"], "u": "https://arxiv.org/pdf/1906.02849", "hl": false}, {"id": 58, "t": "Curriculum Semi-Supervised Segmentation", "v": "MICCAI 2019", "y": 2019, "k": ["Weak & semi supervision", "Segmentation"], "u": "https://arxiv.org/pdf/1904.05236", "hl": false}, {"id": 59, "t": "Constrained Domain Adaptation for Segmentation", "v": "MICCAI 2019", "y": 2019, "k": ["Domain adaptation", "Segmentation"], "u": "https://arxiv.org/pdf/1908.02996", "hl": false}, {"id": 60, "t": "Boundary Loss for Highly Unbalanced Segmentation", "v": "MIDL 2019", "y": 2019, "k": ["Segmentation"], "u": "https://openreview.net/forum?id=S1gTA5VggE", "hl": true}, {"id": 61, "t": "Constrained-CNN Losses for Weakly Supervised Segmentation", "v": "MedIA 2019", "y": 2019, "k": ["Weak & semi supervision", "Segmentation"], "u": "https://www.sciencedirect.com/science/article/abs/pii/S1361841518306145", "hl": false}, {"id": 62, "t": "HyperDenseNet: A Hyper-Densely Connected CNN for Multi-Modal Image Segmentation", "v": "TMI 2018", "y": 2018, "k": ["Segmentation"], "u": "https://ieeexplore.ieee.org/abstract/document/8515234", "hl": false}, {"id": 63, "t": "Size-Constraint Loss for Weakly Supervised CNN Segmentation", "v": "MIDL 2018", "y": 2018, "k": ["Weak & semi supervision", "Segmentation"], "u": "https://openreview.net/pdf?id=BkIBHb2sG", "hl": true}, {"id": 64, "t": "Isointense Infant Brain Segmentation with a Hyper-Dense Connected Convolutional Neural Network", "v": "ISBI 2018", "y": 2018, "k": ["Segmentation"], "u": "https://arxiv.org/pdf/1710.05956", "hl": true}, {"id": 65, "t": "Unbiased Shape Compactness for Segmentation", "v": "MICCAI 2017", "y": 2017, "k": ["Segmentation"], "u": "https://arxiv.org/pdf/1704.08908", "hl": false}, {"id": 66, "t": "3D Fully Convolutional Networks for Subcortical Segmentation in MRI: A Large-Scale Study", "v": "NeuroImage 2017", "y": 2017, "k": ["Segmentation"], "u": "https://arxiv.org/pdf/1612.03925", "hl": false}, {"id": 67, "t": "DOPE: Distributed Optimization for Pairwise Energies", "v": "CVPR 2017", "y": 2017, "k": ["Segmentation"], "u": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Dolz_DOPE_Distributed_Optimization_CVPR_2017_paper.pdf", "hl": false}]}</script>
+<script>
+(function () {
+  /* ---------- publication filters ---------- */
+  var q = document.getElementById('q'), chips = document.querySelectorAll('.chip'),
+      pubs = document.querySelectorAll('.pub'), years = document.querySelectorAll('.year'),
+      count = document.getElementById('count'), empty = document.getElementById('empty'), mode = 'all';
+  function apply() {
+    var terms = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean), shown = 0;
+    pubs.forEach(function (p) {
+      var ok = mode === 'all' || (mode === 'hl' ? p.dataset.hl === '1' : p.dataset.kind === mode);
+      if (ok && terms.length) ok = terms.every(function (t) { return p.dataset.search.indexOf(t) !== -1; });
+      p.hidden = !ok; if (ok) shown++;
+    });
+    years.forEach(function (y) { y.hidden = !y.querySelector('.pub:not([hidden])'); });
+    count.textContent = shown + (shown === 1 ? ' paper' : ' papers');
+    empty.hidden = shown !== 0;
+  }
+  q.addEventListener('input', apply);
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      mode = c.dataset.f;
+      chips.forEach(function (o) { var on = o === c; o.classList.toggle('on', on); o.setAttribute('aria-pressed', on); });
+      apply();
+    });
+  });
+  function showTopic(t) {
+    q.value = t.toLowerCase(); mode = 'all';
+    chips.forEach(function (o) { var on = o.dataset.f === 'all'; o.classList.toggle('on', on); o.setAttribute('aria-pressed', on); });
+    apply();
+    document.getElementById('publications').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  /* ---------- news ---------- */
+  var more = document.getElementById('morenews'), hiddenNews = document.querySelectorAll('.more-news');
+  if (!hiddenNews.length) more.hidden = true;
+  more.addEventListener('click', function () {
+    var open = more.dataset.open === '1';
+    hiddenNews.forEach(function (li) { li.hidden = open; });
+    more.dataset.open = open ? '0' : '1';
+    more.innerHTML = open ? 'Show more news <span aria-hidden="true">⌄</span>' : 'Show less <span aria-hidden="true">⌃</span>';
+  });
+
+  /* ---------- carousel ---------- */
+  var car = document.getElementById('carousel'), bar = document.getElementById('bar');
+  function step(dir) { var c = car.querySelector('.card'); car.scrollBy({ left: dir * (c.offsetWidth + 16), behavior: 'smooth' }); }
+  document.getElementById('prev').onclick = function () { step(-1); };
+  document.getElementById('next').onclick = function () { step(1); };
+  function prog() {
+    var max = car.scrollWidth - car.clientWidth;
+    var vis = car.clientWidth / car.scrollWidth;
+    bar.style.width = (vis * 100) + '%';
+    bar.style.marginLeft = (max > 0 ? (car.scrollLeft / car.scrollWidth) * 100 : 0) + '%';
+  }
+  car.addEventListener('scroll', prog, { passive: true }); window.addEventListener('resize', prog); prog();
+
+  /* ---------- research graph ---------- */
+  var data = JSON.parse(document.getElementById('graph-data').textContent);
+  var svg = document.getElementById('graph'), tip = document.getElementById('tip'), NS = 'http://www.w3.org/2000/svg';
+  var W = 800, H = 460, nodes = [], links = [], topicIdx = {};
+  var palette = ['#1f4fa0', '#2f7d6d', '#7a4fb0', '#c0612b', '#2b8bb5', '#b23a48', '#5d6778', '#3a5f8f'];
+  data.topics.forEach(function (t, i) {
+    var a = i / data.topics.length * Math.PI * 2;
+    topicIdx[t] = nodes.length;
+    nodes.push({ topic: true, name: t, color: palette[i % palette.length], x: W / 2 + 330 * Math.cos(a - Math.PI / 2), y: H / 2 + 185 * Math.sin(a - Math.PI / 2), vx: 0, vy: 0, r: 7 });
+  });
+  var seed = 7; function rnd() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
+  data.papers.forEach(function (p) {
+    var n = { paper: p, x: W / 2 + (rnd() - .5) * 300, y: H / 2 + (rnd() - .5) * 200, vx: 0, vy: 0, r: p.hl ? 5.5 : 4.5 };
+    var idx = nodes.length; nodes.push(n);
+    p.k.forEach(function (t) { links.push([idx, topicIdx[t]]); });
+  });
+  // topics are pinned on an ellipse; papers settle between the topics they share
+  nodes.forEach(function (n, i) { if (n.topic) { n.fixed = true; } });
+  for (var it = 0; it < 300; it++) {
+    var alpha = 1 - it / 300;
+    for (var i = 0; i < nodes.length; i++) for (var j = i + 1; j < nodes.length; j++) {
+      var a = nodes[i], b = nodes[j]; if (a.fixed && b.fixed) continue;
+      var dx = b.x - a.x, dy = b.y - a.y, d2 = dx * dx + dy * dy + 0.01;
+      var rep = (a.topic || b.topic ? 420 : 260) / d2, d = Math.sqrt(d2); dx /= d; dy /= d;
+      if (!a.fixed) { a.vx -= dx * rep; a.vy -= dy * rep; }
+      if (!b.fixed) { b.vx += dx * rep; b.vy += dy * rep; }
+    }
+    links.forEach(function (l) {
+      var a = nodes[l[0]], b = nodes[l[1]], dx = b.x - a.x, dy = b.y - a.y, d = Math.sqrt(dx * dx + dy * dy) + 0.01;
+      var f = (d - 40) * 0.03; a.vx += dx / d * f; a.vy += dy / d * f;
+    });
+    nodes.forEach(function (n) {
+      if (n.fixed) return;
+      n.x += n.vx * alpha; n.y += n.vy * alpha; n.vx *= 0.55; n.vy *= 0.55;
+      n.x = Math.max(16, Math.min(W - 16, n.x)); n.y = Math.max(16, Math.min(H - 16, n.y));
+    });
+  }
+  function el(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); (parent || svg).appendChild(e); return e; }
+  var gl = el('g', { class: 'g-links' }), gn = el('g', { class: 'g-nodes' }), gt = el('g', { class: 'g-topics' });
+  var lineEls = links.map(function (l) {
+    var a = nodes[l[0]], b = nodes[l[1]];
+    return el('line', { x1: a.x, y1: a.y, x2: b.x, y2: b.y, stroke: b.color, 'stroke-opacity': .18, 'stroke-width': 1 }, gl);
+  });
+  var minY = 2017, maxY = 2026;
+  function shade(y) { var t = (y - minY) / (maxY - minY); var l = 82 - t * 52; return 'hsl(218, 62%, ' + l + '%)'; }
+  nodes.forEach(function (n, i) {
+    if (n.topic) return;
+    var c = el('circle', { cx: n.x, cy: n.y, r: n.r, fill: shade(n.paper.y), class: 'pnode' + (n.paper.hl ? ' hl' : ''), tabindex: 0 }, gn);
+    c.addEventListener('mouseenter', function (ev) { focusNode(i, true); showTip(n); });
+    c.addEventListener('mouseleave', function () { focusNode(i, false); tip.hidden = true; });
+    c.addEventListener('focus', function () { focusNode(i, true); showTip(n); });
+    c.addEventListener('blur', function () { focusNode(i, false); tip.hidden = true; });
+    c.addEventListener('click', function () { if (n.paper.u && n.paper.u !== '#') window.open(n.paper.u, '_blank', 'noopener'); });
+    c.addEventListener('keydown', function (e) { if (e.key === 'Enter') c.dispatchEvent(new Event('click')); });
+  });
+  nodes.forEach(function (n, i) {
+    if (!n.topic) return;
+    var g = el('g', { class: 'tnode', tabindex: 0, role: 'button', 'aria-label': 'Show papers on ' + n.name }, gt);
+    var cnt = links.filter(function (l) { return l[1] === i; }).length;
+    var label = n.name.toUpperCase() + '  ' + cnt;
+    var w = label.length * 6.4 + 20;
+    var lx = Math.max(w / 2 + 4, Math.min(W - w / 2 - 4, n.x));
+    el('circle', { cx: n.x, cy: n.y, r: 6, fill: n.color }, g);
+    var up = n.y < H / 2, ly = up ? n.y - 29 : n.y + 9;
+    el('rect', { x: lx - w / 2, y: ly, width: w, height: 20, rx: 10, fill: '#fff', stroke: n.color, 'stroke-opacity': .45 }, g);
+    var t = el('text', { x: lx, y: ly + 14, 'text-anchor': 'middle', fill: n.color }, g); t.textContent = label;
+    g.addEventListener('mouseenter', function () { focusTopic(i, true); });
+    g.addEventListener('mouseleave', function () { focusTopic(i, false); });
+    g.addEventListener('click', function () { showTopic(n.name); });
+    g.addEventListener('keydown', function (e) { if (e.key === 'Enter') showTopic(n.name); });
+  });
+  function focusNode(i, on) {
+    svg.classList.toggle('dim', on);
+    links.forEach(function (l, k) { if (l[0] === i) lineEls[k].classList.toggle('lit', on); });
+  }
+  function focusTopic(i, on) {
+    svg.classList.toggle('dim', on);
+    links.forEach(function (l, k) { if (l[1] === i) lineEls[k].classList.toggle('lit', on); });
+  }
+  function showTip(n) {
+    var box = svg.getBoundingClientRect(), s = box.width / W;
+    tip.innerHTML = '<strong></strong><span></span>';
+    tip.firstChild.textContent = n.paper.t;
+    tip.lastChild.textContent = n.paper.v + (n.paper.k.length ? ' · ' + n.paper.k.join(', ') : '');
+    tip.hidden = false;
+    var x = n.x * s, y = n.y * s;
+    tip.style.left = Math.min(Math.max(x - 140, 4), box.width - 284) + 'px';
+    tip.style.top = (y + 14) + 'px';
+  }
+  var lg = document.getElementById('legend');
+  for (var y = minY; y <= maxY; y++) {
+    var s = document.createElement('span'); s.innerHTML = '<i></i>' + y; s.firstChild.style.background = shade(y); lg.appendChild(s);
+  }
+
+  /* ---------- active nav ---------- */
+  var navlinks = document.querySelectorAll('.nav-links a'), map = {};
+  navlinks.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting && map[e.target.id]) { navlinks.forEach(function (a) { a.classList.remove('active'); }); map[e.target.id].classList.add('active'); }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    Object.keys(map).forEach(function (id) { var e = document.getElementById(id); if (e) io.observe(e); });
+  }
+})();
+</script>
+</body>
+</html>
